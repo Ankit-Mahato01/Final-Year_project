@@ -22,15 +22,27 @@ def home():
 
 @app.route("/predict", methods=["POST"])
 def predict():
+
     data = request.get_json(force=True)
     symptoms = data.get("symptoms", "").strip()
 
-    if len(symptoms.split()) < 3:
-        return jsonify({"error": "Enter at least 3 symptoms"}), 400
-
+    # Vectorize
     X = vectorizer.transform([symptoms])
-    disease = model.predict(X)[0].lower().strip()
 
+    # Reject random / unknown input
+    if X.sum() == 0:
+        return jsonify({
+            "error": "Symptoms not recognized. Please enter valid medical symptoms."
+        }), 400
+
+    # Predict with confidence
+    proba = model.predict_proba(X)
+    confidence = max(proba[0]) * 100
+    predicted = model.classes_[proba[0].argmax()]
+
+    disease = predicted.lower().strip()
+
+    # Lookup medicine & remedies
     meds = medicine_df[medicine_df["Disease"] == disease]
     remedies = remedy_df[remedy_df["Disease"] == disease]
 
@@ -39,6 +51,7 @@ def predict():
 
     return jsonify({
         "disease": disease.title(),
+        "confidence": round(confidence, 2),
         "medicines": medicines,
         "home_remedies": home_remedies,
         "disclaimer": "This is not a medical prescription. Consult a doctor."
