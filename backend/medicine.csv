@@ -1,0 +1,30 @@
+Disease,Medicine_1,Medicine_2,Medicine_3
+Viral Fever,Paracetamol,ORS,Rest
+Malaria,Chloroquine,Paracetamol,IV Fluids
+Dengue,Paracetamol,IV Fluids,Platelet Monitoring
+Typhoid,Azithromycin,Cefixime,ORS
+Common Cold,Antihistamine,Paracetamol,Steam Inhalation
+COVID-19,Paracetamol,Vitamin C,Rest
+Allergy,Antihistamine,Calamine Lotion,Cold Compress
+Fungal Infection,Clotrimazole,Antifungal Cream,Keep Area Dry
+Asthma,Salbutamol Inhaler,Budesonide,Avoid Triggers
+Migraine,Ibuprofen,Sumatriptan,Rest in Dark Room
+Diabetes,Metformin,Insulin,Diet Control
+Hypertension,Amlodipine,Losartan,Low Salt Diet
+Hypothyroidism,Levothyroxine,Vitamin D,Regular Checkup
+Hyperthyroidism,Carbimazole,Propranolol,Regular Monitoring
+Gastroenteritis,ORS,Ondansetron,Probiotics
+Food Poisoning,ORS,Antiemetic,Probiotics
+Tuberculosis,Rifampicin,Isoniazid,Ethambutol
+Pneumonia,Antibiotics,Paracetamol,Oxygen Therapy
+Bronchitis,Bronchodilator,Expectorant,Rest
+GERD,Antacid,Omeprazole,Avoid Spicy Food
+Peptic Ulcer,Omeprazole,Antibiotics,Antacid
+Urinary Tract Infection,Nitrofurantoin,Antibiotics,Fluids
+Kidney Stone,Pain Relievers,Alpha Blockers,Hydration
+Anemia,Iron Supplements,Folic Acid,Vitamin B12
+Arthritis,Pain Relievers,NSAIDs,Physiotherapy
+Psoriasis,Topical Steroids,Moisturizer,Vitamin D Cream
+Eczema,Antihistamine,Topical Steroids,Moisturizer
+Depression,Antidepressants,Counseling,Regular Follow-up
+Anxiety Disorder,Anti-anxiety Medication,Counseling,Relaxation Therapy

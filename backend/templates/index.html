@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Symptom Checker</title>
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header-card">
+    <h1>AI Symptom Checker</h1>
+    <p>Enter your symptoms to see possible conditions.</p>
+  </div>
+  <label>Select Language</label>
+<select id="language">
+  <option value="en-IN">English</option>
+  <option value="hi-IN">Hindi</option>
+  <option value="bn-IN">Bengali</option>
+</select>
+
+
+  <div class="form-card">
+    <form id="symptom-form">
+
+      <label>Describe your symptoms</label>
+      <textarea id="symptoms"
+        placeholder="Example: I have high fever, cough and headache"
+        required></textarea>
+        <label>Describe your symptoms</label>
+
+<div style="display:flex; gap:10px;">
+  <button type="button" onclick="startVoice()" title="Speak Symptoms">Speak</button>
+</div>
+
+
+      <div class="row">
+        <div>
+          <label>Age</label>
+          <input type="number" id="age" value="25">
+        </div>
+
+        <div>
+          <label>Gender</label>
+          <select id="gender">
+            <option>Male</option>
+            <option>Female</option>
+            <option selected>Other</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Duration (days)</label>
+          <input type="number" id="duration" value="3">
+        </div>
+
+        <div>
+          <label>Severity</label>
+          <select id="severity">
+            <option>Mild</option>
+            <option selected>Moderate</option>
+            <option>Severe</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="submit">Check Symptoms</button>
+
+    </form>
+  </div>
+
+  <div id="result" class="result-card"></div>
+
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

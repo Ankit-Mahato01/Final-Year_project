@@ -1,0 +1,2101 @@
+symptoms,disease
+headache nausea sensitivity to light sweating mild fatigue,Migraine
+chest pain shortness of breath sweating vomiting weakness body ache,Heart Attack
+frequent urination excessive thirst weight loss vomiting severe headache,Diabetes
+skin rash itching redness swelling mild nausea sweating,Allergy
+persistent sadness loss of interest fatigue severe vomiting chills,Depression
+weight gain fatigue cold intolerance fatigue mild dizziness,Hypothyroidism
+leg swelling pain redness weakness mild body ache,Deep Vein Thrombosis
+abdominal pain diarrhea vomiting dehydration mild dizziness body ache,Gastroenteritis
+yellow skin dark urine fatigue nausea sweating headache,Jaundice
+runny nose sneezing itchy eyes sweating mild headache,Allergic Rhinitis
+headache nausea sensitivity to light dizziness mild weakness,Migraine
+memory loss confusion disorientation body ache persistent loss of appetite,Alzheimer's Disease
+headache nausea sensitivity to light sweating nausea body ache,Migraine
+tremor stiffness slow movement vomiting nausea body ache,Parkinson's Disease
+persistent sadness loss of interest fatigue body ache vomiting loss of appetite,Depression
+vision loss headache nausea body ache weakness headache,Glaucoma
+shortness of breath wheezing chest tightness dizziness chills persistent,Asthma
+fever with chills sweating nausea fatigue vomiting body ache,Malaria
+skin rash itching redness swelling loss of appetite nausea fatigue,Allergy
+runny nose sneezing itchy eyes dizziness severe chills,Allergic Rhinitis
+weight gain fatigue cold intolerance loss of appetite fatigue body ache,Hypothyroidism
+fever with chills sweating nausea mild nausea persistent,Malaria
+high fever headache body pain fatigue loss of appetite persistent chills,Viral Fever
+runny nose sneezing itchy eyes persistent headache loss of appetite,Allergic Rhinitis
+skin rash itching redness swelling persistent dizziness loss of appetite,Allergy
+memory loss confusion disorientation nausea chills fatigue,Alzheimer's Disease
+sore throat difficulty swallowing fever vomiting severe weakness,Tonsillitis
+itching skin rash white patches headache persistent dizziness,Fungal Infection
+vomiting abdominal cramps food poisoning mild nausea severe,Food Poisoning
+burning urination pelvic pain fever vomiting nausea body ache,Urinary Tract Infection
+fear anxiety sweating trembling chills loss of appetite headache,Anxiety Disorder
+fever cough cold sore throat weakness loss of appetite nausea,Common Cold
+memory loss confusion disorientation weakness sweating mild,Alzheimer's Disease
+headache nausea sensitivity to light headache dizziness vomiting,Migraine
+bone pain fractures weakness chills sweating body ache,Osteoporosis
+persistent sadness loss of interest fatigue mild weakness persistent,Depression
+bone pain fractures weakness fatigue body ache severe,Osteoporosis
+ear pain discharge hearing loss chills headache loss of appetite,Ear Infection
+frequent urination excessive thirst weight loss body ache nausea sweating,Diabetes
+fear anxiety sweating trembling loss of appetite weakness vomiting,Anxiety Disorder
+bone pain fractures weakness fatigue chills sweating,Osteoporosis
+high fever severe headache eye pain joint pain rash loss of appetite weakness body ache,Dengue
+frequent urination excessive thirst weight loss chills mild body ache,Diabetes
+frequent urination excessive thirst weight loss sweating headache chills,Diabetes
+abdominal pain diarrhea vomiting dehydration severe vomiting dizziness,Gastroenteritis
+memory loss confusion disorientation weakness body ache loss of appetite,Alzheimer's Disease
+fear anxiety sweating trembling headache mild weakness,Anxiety Disorder
+runny nose sneezing itchy eyes nausea body ache chills,Allergic Rhinitis
+fever cough cold sore throat dizziness fatigue persistent,Common Cold
+memory loss confusion disorientation nausea fatigue loss of appetite,Alzheimer's Disease
+runny nose sneezing itchy eyes headache vomiting dizziness,Allergic Rhinitis
+abdominal pain diarrhea vomiting dehydration severe loss of appetite sweating,Gastroenteritis
+leg swelling pain redness headache mild fatigue,Deep Vein Thrombosis
+frequent urination excessive thirst weight loss dizziness loss of appetite sweating,Diabetes
+weight loss anxiety sweating palpitations persistent severe sweating,Hyperthyroidism
+itching skin rash white patches weakness loss of appetite dizziness,Fungal Infection
+high fever headache body pain fatigue vomiting dizziness weakness,Viral Fever
+ear pain discharge hearing loss severe body ache mild,Ear Infection
+dry cough fever breathing difficulty weakness loss of appetite fatigue,COVID-19
+itching skin rash white patches mild fatigue chills,Fungal Infection
+fever cough cold sore throat headache chills loss of appetite,Common Cold
+sore throat difficulty swallowing fever body ache vomiting mild,Tonsillitis
+shortness of breath wheezing chest tightness vomiting loss of appetite nausea,Asthma
+dry cough fever breathing difficulty mild weakness chills,COVID-19
+high fever severe headache eye pain joint pain rash dizziness nausea weakness,Dengue
+ear pain discharge hearing loss chills persistent sweating,Ear Infection
+headache nausea sensitivity to light severe body ache mild,Migraine
+vision loss headache nausea dizziness body ache sweating,Glaucoma
+runny nose sneezing itchy eyes sweating nausea body ache,Allergic Rhinitis
+itching skin rash white patches headache fatigue sweating,Fungal Infection
+memory loss confusion disorientation vomiting persistent severe,Alzheimer's Disease
+chest pain shortness of breath sweating dizziness vomiting persistent,Heart Attack
+fear anxiety sweating trembling headache body ache vomiting,Anxiety Disorder
+tremor stiffness slow movement dizziness loss of appetite chills,Parkinson's Disease
+sore throat difficulty swallowing fever mild headache body ache,Tonsillitis
+vomiting abdominal cramps food poisoning severe mild vomiting,Food Poisoning
+skin rash itching redness swelling nausea vomiting headache,Allergy
+frequent urination excessive thirst weight loss mild weakness chills,Diabetes
+vomiting abdominal cramps food poisoning dizziness weakness vomiting,Food Poisoning
+leg swelling pain redness loss of appetite fatigue nausea,Deep Vein Thrombosis
+fear anxiety sweating trembling severe dizziness sweating,Anxiety Disorder
+headache nausea sensitivity to light loss of appetite persistent chills,Migraine
+persistent cough weight loss night sweats weakness fatigue body ache,Tuberculosis
+high fever headache body pain fatigue headache severe nausea,Viral Fever
+headache nausea sensitivity to light body ache mild persistent,Migraine
+shortness of breath wheezing chest tightness fatigue body ache sweating,Asthma
+chest pain shortness of breath sweating body ache loss of appetite chills,Heart Attack
+fever cough cold sore throat weakness fatigue loss of appetite,Common Cold
+fever with chills sweating nausea mild persistent body ache,Malaria
+runny nose sneezing itchy eyes nausea loss of appetite persistent,Allergic Rhinitis
+joint pain stiffness swelling severe persistent body ache,Arthritis
+fever cough cold sore throat nausea loss of appetite severe,Common Cold
+high fever headache body pain fatigue chills persistent nausea,Viral Fever
+tremor stiffness slow movement loss of appetite persistent body ache,Parkinson's Disease
+fear anxiety sweating trembling severe chills headache,Anxiety Disorder
+weight loss anxiety sweating palpitations fatigue persistent sweating,Hyperthyroidism
+headache nausea sensitivity to light mild fatigue body ache,Migraine
+yellow skin dark urine fatigue sweating severe vomiting,Jaundice
+tremor stiffness slow movement persistent headache weakness,Parkinson's Disease
+leg swelling pain redness nausea persistent fatigue,Deep Vein Thrombosis
+vision loss headache nausea headache persistent body ache,Glaucoma
+shortness of breath wheezing chest tightness mild nausea weakness,Asthma
+itching skin rash white patches sweating severe headache,Fungal Infection
+persistent sadness loss of interest fatigue loss of appetite headache vomiting,Depression
+skin rash itching redness swelling fatigue loss of appetite nausea,Allergy
+weight gain fatigue cold intolerance body ache sweating fatigue,Hypothyroidism
+sore throat difficulty swallowing fever nausea dizziness headache,Tonsillitis
+fear anxiety sweating trembling chills fatigue persistent,Anxiety Disorder
+fever cough cold sore throat loss of appetite persistent headache,Common Cold
+leg swelling pain redness body ache loss of appetite weakness,Deep Vein Thrombosis
+itching skin rash white patches nausea chills weakness,Fungal Infection
+vision loss headache nausea nausea sweating chills,Glaucoma
+memory loss confusion disorientation nausea weakness chills,Alzheimer's Disease
+continuous fever abdominal pain weakness severe body ache sweating,Typhoid
+tremor stiffness slow movement fatigue mild persistent,Parkinson's Disease
+ear pain discharge hearing loss sweating vomiting headache,Ear Infection
+high fever headache body pain fatigue headache persistent vomiting,Viral Fever
+shortness of breath wheezing chest tightness nausea fatigue sweating,Asthma
+fever with chills sweating nausea body ache persistent severe,Malaria
+shortness of breath wheezing chest tightness body ache weakness headache,Asthma
+weight loss anxiety sweating palpitations persistent loss of appetite vomiting,Hyperthyroidism
+high fever headache body pain fatigue persistent loss of appetite severe,Viral Fever
+high fever severe headache eye pain joint pain rash fatigue dizziness severe,Dengue
+persistent cough weight loss night sweats vomiting body ache weakness,Tuberculosis
+high fever severe headache eye pain joint pain rash chills persistent headache,Dengue
+ear pain discharge hearing loss nausea severe vomiting,Ear Infection
+weight loss anxiety sweating palpitations weakness vomiting fatigue,Hyperthyroidism
+vision loss headache nausea body ache mild sweating,Glaucoma
+chest pain shortness of breath sweating fatigue weakness persistent,Heart Attack
+weight gain fatigue cold intolerance mild dizziness body ache,Hypothyroidism
+frequent urination excessive thirst weight loss chills fatigue headache,Diabetes
+persistent sadness loss of interest fatigue chills vomiting body ache,Depression
+leg swelling pain redness body ache vomiting mild,Deep Vein Thrombosis
+weight loss anxiety sweating palpitations loss of appetite headache nausea,Hyperthyroidism
+leg swelling pain redness weakness chills headache,Deep Vein Thrombosis
+weight gain fatigue cold intolerance dizziness severe chills,Hypothyroidism
+abdominal pain diarrhea vomiting dehydration severe persistent weakness,Gastroenteritis
+high fever headache body pain fatigue headache sweating loss of appetite,Viral Fever
+high fever headache body pain fatigue nausea mild persistent,Viral Fever
+memory loss confusion disorientation severe fatigue weakness,Alzheimer's Disease
+chest pain shortness of breath sweating loss of appetite dizziness vomiting,Heart Attack
+abdominal pain diarrhea vomiting dehydration nausea chills mild,Gastroenteritis
+persistent sadness loss of interest fatigue dizziness loss of appetite headache,Depression
+shortness of breath wheezing chest tightness vomiting sweating dizziness,Asthma
+chest pain shortness of breath sweating mild nausea vomiting,Heart Attack
+ear pain discharge hearing loss severe fatigue mild,Ear Infection
+continuous fever abdominal pain weakness mild severe vomiting,Typhoid
+sore throat difficulty swallowing fever loss of appetite severe headache,Tonsillitis
+weight gain fatigue cold intolerance persistent mild weakness,Hypothyroidism
+frequent urination excessive thirst weight loss sweating mild loss of appetite,Diabetes
+fever with chills sweating nausea body ache loss of appetite dizziness,Malaria
+frequent urination excessive thirst weight loss severe chills loss of appetite,Diabetes
+fear anxiety sweating trembling nausea dizziness persistent,Anxiety Disorder
+bone pain fractures weakness vomiting dizziness persistent,Osteoporosis
+shortness of breath wheezing chest tightness weakness body ache sweating,Asthma
+abdominal pain diarrhea vomiting dehydration weakness vomiting sweating,Gastroenteritis
+shortness of breath wheezing chest tightness fatigue sweating vomiting,Asthma
+high fever severe headache eye pain joint pain rash weakness vomiting loss of appetite,Dengue
+persistent cough weight loss night sweats vomiting fatigue sweating,Tuberculosis
+fear anxiety sweating trembling loss of appetite nausea headache,Anxiety Disorder
+fever cough cold sore throat severe chills fatigue,Common Cold
+memory loss confusion disorientation weakness severe mild,Alzheimer's Disease
+vomiting abdominal cramps food poisoning sweating body ache weakness,Food Poisoning
+joint pain stiffness swelling body ache loss of appetite nausea,Arthritis
+headache nausea sensitivity to light sweating loss of appetite dizziness,Migraine
+burning urination pelvic pain fever mild nausea weakness,Urinary Tract Infection
+persistent sadness loss of interest fatigue nausea mild dizziness,Depression
+dry cough fever breathing difficulty dizziness fatigue body ache,COVID-19
+persistent sadness loss of interest fatigue sweating nausea body ache,Depression
+persistent sadness loss of interest fatigue dizziness fatigue persistent,Depression
+persistent sadness loss of interest fatigue fatigue headache severe,Depression
+yellow skin dark urine fatigue severe fatigue loss of appetite,Jaundice
+headache nausea sensitivity to light dizziness headache weakness,Migraine
+high fever severe headache eye pain joint pain rash loss of appetite severe mild,Dengue
+high fever severe headache eye pain joint pain rash severe sweating loss of appetite,Dengue
+continuous fever abdominal pain weakness sweating mild body ache,Typhoid
+weight loss anxiety sweating palpitations dizziness weakness severe,Hyperthyroidism
+joint pain stiffness swelling severe mild fatigue,Arthritis
+frequent urination excessive thirst weight loss mild sweating dizziness,Diabetes
+itching skin rash white patches loss of appetite body ache fatigue,Fungal Infection
+dry cough fever breathing difficulty chills vomiting loss of appetite,COVID-19
+frequent urination excessive thirst weight loss persistent weakness fatigue,Diabetes
+continuous fever abdominal pain weakness sweating nausea severe,Typhoid
+bone pain fractures weakness fatigue severe body ache,Osteoporosis
+fear anxiety sweating trembling dizziness weakness mild,Anxiety Disorder
+itching skin rash white patches weakness body ache vomiting,Fungal Infection
+persistent cough weight loss night sweats sweating weakness chills,Tuberculosis
+shortness of breath wheezing chest tightness weakness headache chills,Asthma
+abdominal pain diarrhea vomiting dehydration vomiting sweating body ache,Gastroenteritis
+fear anxiety sweating trembling headache weakness body ache,Anxiety Disorder
+weight gain fatigue cold intolerance persistent nausea fatigue,Hypothyroidism
+weight gain fatigue cold intolerance sweating chills severe,Hypothyroidism
+weight loss anxiety sweating palpitations loss of appetite headache body ache,Hyperthyroidism
+bone pain fractures weakness severe weakness dizziness,Osteoporosis
+high fever headache body pain fatigue nausea loss of appetite weakness,Viral Fever
+high fever headache body pain fatigue persistent headache nausea,Viral Fever
+fear anxiety sweating trembling loss of appetite weakness body ache,Anxiety Disorder
+abdominal pain diarrhea vomiting dehydration weakness dizziness loss of appetite,Gastroenteritis
+joint pain stiffness swelling vomiting body ache headache,Arthritis
+itching skin rash white patches headache body ache persistent,Fungal Infection
+burning urination pelvic pain fever persistent severe mild,Urinary Tract Infection
+fever cough cold sore throat mild vomiting loss of appetite,Common Cold
+runny nose sneezing itchy eyes sweating vomiting headache,Allergic Rhinitis
+persistent sadness loss of interest fatigue nausea chills dizziness,Depression
+memory loss confusion disorientation body ache chills headache,Alzheimer's Disease
+persistent sadness loss of interest fatigue weakness dizziness chills,Depression
+sore throat difficulty swallowing fever chills severe nausea,Tonsillitis
+bone pain fractures weakness loss of appetite severe vomiting,Osteoporosis
+runny nose sneezing itchy eyes dizziness sweating weakness,Allergic Rhinitis
+joint pain stiffness swelling dizziness mild chills,Arthritis
+skin rash itching redness swelling vomiting persistent body ache,Allergy
+weight loss anxiety sweating palpitations fatigue mild severe,Hyperthyroidism
+yellow skin dark urine fatigue loss of appetite vomiting body ache,Jaundice
+abdominal pain diarrhea vomiting dehydration loss of appetite sweating weakness,Gastroenteritis
+skin rash itching redness swelling weakness loss of appetite persistent,Allergy
+burning urination pelvic pain fever sweating vomiting fatigue,Urinary Tract Infection
+continuous fever abdominal pain weakness dizziness headache severe,Typhoid
+tremor stiffness slow movement sweating severe loss of appetite,Parkinson's Disease
+skin rash itching redness swelling dizziness chills nausea,Allergy
+vision loss headache nausea loss of appetite chills mild,Glaucoma
+high fever headache body pain fatigue fatigue severe persistent,Viral Fever
+sore throat difficulty swallowing fever weakness chills loss of appetite,Tonsillitis
+memory loss confusion disorientation headache persistent chills,Alzheimer's Disease
+burning urination pelvic pain fever headache persistent body ache,Urinary Tract Infection
+yellow skin dark urine fatigue body ache severe dizziness,Jaundice
+abdominal pain diarrhea vomiting dehydration fatigue loss of appetite chills,Gastroenteritis
+dry cough fever breathing difficulty body ache fatigue persistent,COVID-19
+fear anxiety sweating trembling severe sweating persistent,Anxiety Disorder
+weight loss anxiety sweating palpitations headache chills sweating,Hyperthyroidism
+bone pain fractures weakness weakness nausea severe,Osteoporosis
+chest pain shortness of breath sweating vomiting sweating fatigue,Heart Attack
+continuous fever abdominal pain weakness mild dizziness body ache,Typhoid
+continuous fever abdominal pain weakness dizziness vomiting chills,Typhoid
+runny nose sneezing itchy eyes headache fatigue persistent,Allergic Rhinitis
+memory loss confusion disorientation vomiting chills severe,Alzheimer's Disease
+yellow skin dark urine fatigue fatigue sweating body ache,Jaundice
+abdominal pain diarrhea vomiting dehydration persistent severe dizziness,Gastroenteritis
+weight gain fatigue cold intolerance weakness loss of appetite sweating,Hypothyroidism
+weight gain fatigue cold intolerance loss of appetite severe dizziness,Hypothyroidism
+shortness of breath wheezing chest tightness severe nausea fatigue,Asthma
+vision loss headache nausea headache loss of appetite persistent,Glaucoma
+headache nausea sensitivity to light chills sweating severe,Migraine
+persistent sadness loss of interest fatigue headache severe fatigue,Depression
+frequent urination excessive thirst weight loss chills headache weakness,Diabetes
+chest pain shortness of breath sweating vomiting body ache loss of appetite,Heart Attack
+runny nose sneezing itchy eyes severe dizziness vomiting,Allergic Rhinitis
+persistent cough weight loss night sweats vomiting severe headache,Tuberculosis
+high fever severe headache eye pain joint pain rash sweating chills severe,Dengue
+shortness of breath wheezing chest tightness severe persistent mild,Asthma
+tremor stiffness slow movement headache vomiting sweating,Parkinson's Disease
+runny nose sneezing itchy eyes loss of appetite chills nausea,Allergic Rhinitis
+vomiting abdominal cramps food poisoning weakness headache dizziness,Food Poisoning
+persistent sadness loss of interest fatigue nausea body ache sweating,Depression
+fear anxiety sweating trembling persistent nausea fatigue,Anxiety Disorder
+headache nausea sensitivity to light fatigue loss of appetite sweating,Migraine
+abdominal pain diarrhea vomiting dehydration mild vomiting dizziness,Gastroenteritis
+headache nausea sensitivity to light vomiting persistent nausea,Migraine
+bone pain fractures weakness mild chills fatigue,Osteoporosis
+high fever severe headache eye pain joint pain rash body ache loss of appetite mild,Dengue
+yellow skin dark urine fatigue persistent headache loss of appetite,Jaundice
+fever with chills sweating nausea chills weakness nausea,Malaria
+persistent cough weight loss night sweats chills headache dizziness,Tuberculosis
+chest pain shortness of breath sweating body ache chills loss of appetite,Heart Attack
+headache nausea sensitivity to light fatigue weakness body ache,Migraine
+burning urination pelvic pain fever nausea mild headache,Urinary Tract Infection
+fever cough cold sore throat persistent severe chills,Common Cold
+weight gain fatigue cold intolerance vomiting dizziness body ache,Hypothyroidism
+vision loss headache nausea sweating severe mild,Glaucoma
+bone pain fractures weakness body ache nausea persistent,Osteoporosis
+headache nausea sensitivity to light persistent sweating headache,Migraine
+fever with chills sweating nausea fatigue mild sweating,Malaria
+vomiting abdominal cramps food poisoning persistent weakness sweating,Food Poisoning
+sore throat difficulty swallowing fever mild sweating chills,Tonsillitis
+headache nausea sensitivity to light dizziness weakness severe,Migraine
+high fever headache body pain fatigue weakness persistent mild,Viral Fever
+fever with chills sweating nausea persistent nausea body ache,Malaria
+skin rash itching redness swelling sweating weakness chills,Allergy
+shortness of breath wheezing chest tightness weakness sweating vomiting,Asthma
+itching skin rash white patches vomiting headache chills,Fungal Infection
+chest pain shortness of breath sweating severe loss of appetite nausea,Heart Attack
+shortness of breath wheezing chest tightness mild dizziness chills,Asthma
+yellow skin dark urine fatigue chills dizziness fatigue,Jaundice
+high fever severe headache eye pain joint pain rash chills sweating fatigue,Dengue
+chest pain shortness of breath sweating chills severe fatigue,Heart Attack
+sore throat difficulty swallowing fever weakness nausea dizziness,Tonsillitis
+high fever severe headache eye pain joint pain rash persistent mild headache,Dengue
+burning urination pelvic pain fever mild chills headache,Urinary Tract Infection
+itching skin rash white patches sweating nausea body ache,Fungal Infection
+itching skin rash white patches mild weakness dizziness,Fungal Infection
+fever cough cold sore throat weakness vomiting nausea,Common Cold
+persistent cough weight loss night sweats headache body ache fatigue,Tuberculosis
+vision loss headache nausea dizziness vomiting chills,Glaucoma
+vision loss headache nausea persistent vomiting nausea,Glaucoma
+frequent urination excessive thirst weight loss nausea fatigue dizziness,Diabetes
+weight gain fatigue cold intolerance sweating vomiting dizziness,Hypothyroidism
+bone pain fractures weakness dizziness nausea loss of appetite,Osteoporosis
+leg swelling pain redness body ache headache loss of appetite,Deep Vein Thrombosis
+chest pain shortness of breath sweating persistent nausea severe,Heart Attack
+continuous fever abdominal pain weakness fatigue loss of appetite chills,Typhoid
+ear pain discharge hearing loss weakness headache body ache,Ear Infection
+ear pain discharge hearing loss fatigue sweating headache,Ear Infection
+weight gain fatigue cold intolerance sweating fatigue weakness,Hypothyroidism
+joint pain stiffness swelling dizziness severe vomiting,Arthritis
+burning urination pelvic pain fever mild chills dizziness,Urinary Tract Infection
+itching skin rash white patches fatigue persistent body ache,Fungal Infection
+joint pain stiffness swelling fatigue persistent sweating,Arthritis
+dry cough fever breathing difficulty body ache nausea weakness,COVID-19
+fever cough cold sore throat weakness loss of appetite sweating,Common Cold
+frequent urination excessive thirst weight loss persistent headache fatigue,Diabetes
+vision loss headache nausea mild fatigue chills,Glaucoma
+fever with chills sweating nausea nausea weakness severe,Malaria
+ear pain discharge hearing loss severe persistent fatigue,Ear Infection
+sore throat difficulty swallowing fever loss of appetite headache weakness,Tonsillitis
+fever cough cold sore throat loss of appetite severe sweating,Common Cold
+runny nose sneezing itchy eyes severe mild sweating,Allergic Rhinitis
+shortness of breath wheezing chest tightness severe nausea body ache,Asthma
+sore throat difficulty swallowing fever dizziness headache nausea,Tonsillitis
+persistent sadness loss of interest fatigue chills severe persistent,Depression
+ear pain discharge hearing loss chills headache loss of appetite,Ear Infection
+weight gain fatigue cold intolerance vomiting loss of appetite fatigue,Hypothyroidism
+persistent cough weight loss night sweats body ache sweating vomiting,Tuberculosis
+high fever headache body pain fatigue chills vomiting dizziness,Viral Fever
+memory loss confusion disorientation body ache dizziness nausea,Alzheimer's Disease
+dry cough fever breathing difficulty severe chills body ache,COVID-19
+itching skin rash white patches persistent mild weakness,Fungal Infection
+leg swelling pain redness mild body ache headache,Deep Vein Thrombosis
+abdominal pain diarrhea vomiting dehydration vomiting nausea dizziness,Gastroenteritis
+fever cough cold sore throat nausea persistent mild,Common Cold
+fever cough cold sore throat nausea fatigue chills,Common Cold
+sore throat difficulty swallowing fever loss of appetite sweating mild,Tonsillitis
+chest pain shortness of breath sweating fatigue chills weakness,Heart Attack
+runny nose sneezing itchy eyes mild vomiting fatigue,Allergic Rhinitis
+tremor stiffness slow movement dizziness fatigue loss of appetite,Parkinson's Disease
+dry cough fever breathing difficulty headache nausea chills,COVID-19
+joint pain stiffness swelling nausea persistent severe,Arthritis
+tremor stiffness slow movement chills nausea severe,Parkinson's Disease
+leg swelling pain redness severe nausea body ache,Deep Vein Thrombosis
+persistent cough weight loss night sweats vomiting nausea dizziness,Tuberculosis
+abdominal pain diarrhea vomiting dehydration dizziness nausea sweating,Gastroenteritis
+weight gain fatigue cold intolerance severe vomiting weakness,Hypothyroidism
+fever cough cold sore throat loss of appetite weakness mild,Common Cold
+vision loss headache nausea severe loss of appetite dizziness,Glaucoma
+persistent sadness loss of interest fatigue vomiting headache weakness,Depression
+persistent cough weight loss night sweats sweating severe nausea,Tuberculosis
+itching skin rash white patches mild headache vomiting,Fungal Infection
+persistent sadness loss of interest fatigue headache loss of appetite sweating,Depression
+memory loss confusion disorientation dizziness fatigue chills,Alzheimer's Disease
+frequent urination excessive thirst weight loss dizziness weakness body ache,Diabetes
+fever with chills sweating nausea weakness severe vomiting,Malaria
+fever with chills sweating nausea dizziness loss of appetite persistent,Malaria
+headache nausea sensitivity to light headache chills mild,Migraine
+memory loss confusion disorientation sweating chills weakness,Alzheimer's Disease
+high fever severe headache eye pain joint pain rash body ache nausea sweating,Dengue
+leg swelling pain redness dizziness weakness sweating,Deep Vein Thrombosis
+yellow skin dark urine fatigue weakness nausea severe,Jaundice
+fever cough cold sore throat headache loss of appetite severe,Common Cold
+high fever headache body pain fatigue chills headache severe,Viral Fever
+skin rash itching redness swelling severe dizziness body ache,Allergy
+joint pain stiffness swelling body ache dizziness weakness,Arthritis
+persistent cough weight loss night sweats weakness loss of appetite persistent,Tuberculosis
+vomiting abdominal cramps food poisoning vomiting body ache weakness,Food Poisoning
+joint pain stiffness swelling chills severe nausea,Arthritis
+vision loss headache nausea vomiting fatigue severe,Glaucoma
+dry cough fever breathing difficulty mild nausea vomiting,COVID-19
+runny nose sneezing itchy eyes body ache persistent sweating,Allergic Rhinitis
+memory loss confusion disorientation dizziness vomiting nausea,Alzheimer's Disease
+high fever severe headache eye pain joint pain rash fatigue body ache vomiting,Dengue
+leg swelling pain redness mild fatigue body ache,Deep Vein Thrombosis
+persistent cough weight loss night sweats headache chills persistent,Tuberculosis
+high fever headache body pain fatigue fatigue loss of appetite mild,Viral Fever
+chest pain shortness of breath sweating headache fatigue severe,Heart Attack
+burning urination pelvic pain fever mild weakness chills,Urinary Tract Infection
+sore throat difficulty swallowing fever dizziness headache mild,Tonsillitis
+burning urination pelvic pain fever persistent sweating mild,Urinary Tract Infection
+vomiting abdominal cramps food poisoning severe headache chills,Food Poisoning
+vomiting abdominal cramps food poisoning sweating fatigue mild,Food Poisoning
+fever cough cold sore throat dizziness sweating headache,Common Cold
+dry cough fever breathing difficulty persistent sweating headache,COVID-19
+leg swelling pain redness body ache chills mild,Deep Vein Thrombosis
+ear pain discharge hearing loss body ache dizziness nausea,Ear Infection
+abdominal pain diarrhea vomiting dehydration vomiting sweating loss of appetite,Gastroenteritis
+abdominal pain diarrhea vomiting dehydration sweating dizziness severe,Gastroenteritis
+persistent sadness loss of interest fatigue body ache severe weakness,Depression
+leg swelling pain redness fatigue nausea severe,Deep Vein Thrombosis
+chest pain shortness of breath sweating nausea weakness chills,Heart Attack
+burning urination pelvic pain fever severe vomiting body ache,Urinary Tract Infection
+weight gain fatigue cold intolerance nausea body ache headache,Hypothyroidism
+weight loss anxiety sweating palpitations vomiting chills weakness,Hyperthyroidism
+vision loss headache nausea weakness severe nausea,Glaucoma
+fear anxiety sweating trembling weakness vomiting sweating,Anxiety Disorder
+runny nose sneezing itchy eyes headache vomiting persistent,Allergic Rhinitis
+high fever severe headache eye pain joint pain rash persistent sweating mild,Dengue
+continuous fever abdominal pain weakness headache sweating chills,Typhoid
+fever cough cold sore throat vomiting fatigue mild,Common Cold
+leg swelling pain redness mild chills fatigue,Deep Vein Thrombosis
+bone pain fractures weakness persistent dizziness chills,Osteoporosis
+leg swelling pain redness dizziness mild sweating,Deep Vein Thrombosis
+high fever severe headache eye pain joint pain rash sweating loss of appetite mild,Dengue
+shortness of breath wheezing chest tightness loss of appetite weakness severe,Asthma
+burning urination pelvic pain fever loss of appetite sweating vomiting,Urinary Tract Infection
+weight loss anxiety sweating palpitations dizziness weakness sweating,Hyperthyroidism
+abdominal pain diarrhea vomiting dehydration chills loss of appetite persistent,Gastroenteritis
+joint pain stiffness swelling dizziness persistent sweating,Arthritis
+itching skin rash white patches weakness nausea body ache,Fungal Infection
+tremor stiffness slow movement vomiting mild persistent,Parkinson's Disease
+headache nausea sensitivity to light fatigue mild nausea,Migraine
+skin rash itching redness swelling body ache nausea severe,Allergy
+fever with chills sweating nausea nausea severe body ache,Malaria
+ear pain discharge hearing loss nausea body ache loss of appetite,Ear Infection
+sore throat difficulty swallowing fever nausea dizziness severe,Tonsillitis
+sore throat difficulty swallowing fever nausea headache severe,Tonsillitis
+weight gain fatigue cold intolerance chills headache persistent,Hypothyroidism
+joint pain stiffness swelling severe fatigue mild,Arthritis
+runny nose sneezing itchy eyes persistent fatigue mild,Allergic Rhinitis
+weight loss anxiety sweating palpitations persistent nausea loss of appetite,Hyperthyroidism
+ear pain discharge hearing loss chills mild severe,Ear Infection
+fever cough cold sore throat dizziness chills vomiting,Common Cold
+persistent cough weight loss night sweats dizziness fatigue chills,Tuberculosis
+vision loss headache nausea headache dizziness fatigue,Glaucoma
+high fever headache body pain fatigue body ache sweating fatigue,Viral Fever
+high fever severe headache eye pain joint pain rash weakness body ache dizziness,Dengue
+shortness of breath wheezing chest tightness loss of appetite sweating dizziness,Asthma
+ear pain discharge hearing loss mild vomiting sweating,Ear Infection
+headache nausea sensitivity to light loss of appetite headache weakness,Migraine
+dry cough fever breathing difficulty weakness persistent mild,COVID-19
+high fever severe headache eye pain joint pain rash body ache sweating persistent,Dengue
+persistent cough weight loss night sweats vomiting persistent mild,Tuberculosis
+continuous fever abdominal pain weakness vomiting mild persistent,Typhoid
+fever cough cold sore throat loss of appetite sweating body ache,Common Cold
+weight gain fatigue cold intolerance dizziness fatigue loss of appetite,Hypothyroidism
+high fever headache body pain fatigue headache fatigue persistent,Viral Fever
+itching skin rash white patches mild loss of appetite nausea,Fungal Infection
+yellow skin dark urine fatigue severe fatigue headache,Jaundice
+vision loss headache nausea persistent chills headache,Glaucoma
+chest pain shortness of breath sweating headache chills dizziness,Heart Attack
+shortness of breath wheezing chest tightness headache vomiting nausea,Asthma
+burning urination pelvic pain fever weakness severe sweating,Urinary Tract Infection
+dry cough fever breathing difficulty loss of appetite persistent vomiting,COVID-19
+persistent sadness loss of interest fatigue nausea persistent dizziness,Depression
+persistent sadness loss of interest fatigue body ache loss of appetite dizziness,Depression
+weight gain fatigue cold intolerance severe headache sweating,Hypothyroidism
+persistent cough weight loss night sweats fatigue chills dizziness,Tuberculosis
+itching skin rash white patches body ache chills fatigue,Fungal Infection
+headache nausea sensitivity to light severe headache mild,Migraine
+headache nausea sensitivity to light headache vomiting weakness,Migraine
+headache nausea sensitivity to light vomiting chills dizziness,Migraine
+abdominal pain diarrhea vomiting dehydration body ache nausea severe,Gastroenteritis
+headache nausea sensitivity to light body ache chills vomiting,Migraine
+runny nose sneezing itchy eyes chills sweating mild,Allergic Rhinitis
+continuous fever abdominal pain weakness sweating headache persistent,Typhoid
+frequent urination excessive thirst weight loss chills weakness mild,Diabetes
+dry cough fever breathing difficulty loss of appetite dizziness vomiting,COVID-19
+vomiting abdominal cramps food poisoning nausea weakness severe,Food Poisoning
+fever with chills sweating nausea dizziness vomiting body ache,Malaria
+high fever severe headache eye pain joint pain rash persistent nausea chills,Dengue
+fever with chills sweating nausea vomiting severe dizziness,Malaria
+ear pain discharge hearing loss persistent mild headache,Ear Infection
+yellow skin dark urine fatigue headache body ache nausea,Jaundice
+fear anxiety sweating trembling vomiting mild nausea,Anxiety Disorder
+runny nose sneezing itchy eyes severe body ache fatigue,Allergic Rhinitis
+sore throat difficulty swallowing fever body ache mild nausea,Tonsillitis
+shortness of breath wheezing chest tightness persistent loss of appetite nausea,Asthma
+fever with chills sweating nausea body ache loss of appetite chills,Malaria
+runny nose sneezing itchy eyes severe nausea mild,Allergic Rhinitis
+sore throat difficulty swallowing fever sweating chills weakness,Tonsillitis
+high fever headache body pain fatigue dizziness body ache mild,Viral Fever
+sore throat difficulty swallowing fever body ache loss of appetite nausea,Tonsillitis
+frequent urination excessive thirst weight loss body ache mild sweating,Diabetes
+dry cough fever breathing difficulty severe headache sweating,COVID-19
+shortness of breath wheezing chest tightness mild severe sweating,Asthma
+frequent urination excessive thirst weight loss mild persistent severe,Diabetes
+high fever severe headache eye pain joint pain rash vomiting body ache headache,Dengue
+weight loss anxiety sweating palpitations loss of appetite headache mild,Hyperthyroidism
+high fever headache body pain fatigue weakness nausea body ache,Viral Fever
+burning urination pelvic pain fever nausea headache mild,Urinary Tract Infection
+tremor stiffness slow movement severe vomiting nausea,Parkinson's Disease
+shortness of breath wheezing chest tightness vomiting weakness chills,Asthma
+high fever headache body pain fatigue chills persistent vomiting,Viral Fever
+leg swelling pain redness fatigue severe loss of appetite,Deep Vein Thrombosis
+itching skin rash white patches sweating loss of appetite severe,Fungal Infection
+high fever severe headache eye pain joint pain rash loss of appetite sweating nausea,Dengue
+fever cough cold sore throat mild persistent sweating,Common Cold
+joint pain stiffness swelling weakness dizziness severe,Arthritis
+dry cough fever breathing difficulty persistent dizziness severe,COVID-19
+continuous fever abdominal pain weakness fatigue sweating dizziness,Typhoid
+leg swelling pain redness vomiting dizziness chills,Deep Vein Thrombosis
+high fever headache body pain fatigue severe chills mild,Viral Fever
+vision loss headache nausea severe loss of appetite weakness,Glaucoma
+vomiting abdominal cramps food poisoning dizziness sweating headache,Food Poisoning
+weight loss anxiety sweating palpitations chills persistent loss of appetite,Hyperthyroidism
+vomiting abdominal cramps food poisoning dizziness fatigue persistent,Food Poisoning
+vomiting abdominal cramps food poisoning severe dizziness weakness,Food Poisoning
+high fever headache body pain fatigue chills persistent vomiting,Viral Fever
+continuous fever abdominal pain weakness loss of appetite chills vomiting,Typhoid
+fear anxiety sweating trembling dizziness loss of appetite vomiting,Anxiety Disorder
+vomiting abdominal cramps food poisoning mild fatigue body ache,Food Poisoning
+frequent urination excessive thirst weight loss sweating mild dizziness,Diabetes
+fever cough cold sore throat sweating nausea weakness,Common Cold
+sore throat difficulty swallowing fever sweating dizziness body ache,Tonsillitis
+joint pain stiffness swelling sweating dizziness persistent,Arthritis
+weight loss anxiety sweating palpitations loss of appetite headache nausea,Hyperthyroidism
+abdominal pain diarrhea vomiting dehydration chills nausea persistent,Gastroenteritis
+continuous fever abdominal pain weakness sweating loss of appetite dizziness,Typhoid
+abdominal pain diarrhea vomiting dehydration mild chills headache,Gastroenteritis
+fever with chills sweating nausea weakness fatigue severe,Malaria
+ear pain discharge hearing loss sweating mild headache,Ear Infection
+runny nose sneezing itchy eyes fatigue nausea body ache,Allergic Rhinitis
+headache nausea sensitivity to light loss of appetite fatigue sweating,Migraine
+headache nausea sensitivity to light sweating headache dizziness,Migraine
+headache nausea sensitivity to light headache fatigue sweating,Migraine
+joint pain stiffness swelling chills loss of appetite severe,Arthritis
+yellow skin dark urine fatigue fatigue vomiting headache,Jaundice
+vomiting abdominal cramps food poisoning loss of appetite vomiting persistent,Food Poisoning
+leg swelling pain redness fatigue chills body ache,Deep Vein Thrombosis
+persistent cough weight loss night sweats persistent fatigue nausea,Tuberculosis
+persistent cough weight loss night sweats nausea severe persistent,Tuberculosis
+weight gain fatigue cold intolerance chills body ache sweating,Hypothyroidism
+continuous fever abdominal pain weakness loss of appetite severe weakness,Typhoid
+frequent urination excessive thirst weight loss mild severe headache,Diabetes
+fever cough cold sore throat chills fatigue sweating,Common Cold
+chest pain shortness of breath sweating body ache nausea dizziness,Heart Attack
+memory loss confusion disorientation vomiting mild nausea,Alzheimer's Disease
+continuous fever abdominal pain weakness fatigue chills weakness,Typhoid
+vision loss headache nausea sweating chills vomiting,Glaucoma
+ear pain discharge hearing loss severe loss of appetite sweating,Ear Infection
+high fever headache body pain fatigue chills persistent vomiting,Viral Fever
+continuous fever abdominal pain weakness headache severe vomiting,Typhoid
+ear pain discharge hearing loss vomiting severe chills,Ear Infection
+high fever severe headache eye pain joint pain rash mild vomiting dizziness,Dengue
+high fever severe headache eye pain joint pain rash dizziness weakness headache,Dengue
+persistent sadness loss of interest fatigue fatigue sweating dizziness,Depression
+vision loss headache nausea persistent nausea body ache,Glaucoma
+tremor stiffness slow movement mild dizziness nausea,Parkinson's Disease
+high fever severe headache eye pain joint pain rash persistent headache chills,Dengue
+chest pain shortness of breath sweating sweating weakness body ache,Heart Attack
+fever with chills sweating nausea fatigue sweating nausea,Malaria
+fear anxiety sweating trembling loss of appetite sweating severe,Anxiety Disorder
+dry cough fever breathing difficulty loss of appetite persistent fatigue,COVID-19
+fever with chills sweating nausea weakness chills mild,Malaria
+high fever headache body pain fatigue nausea severe fatigue,Viral Fever
+leg swelling pain redness vomiting body ache nausea,Deep Vein Thrombosis
+vision loss headache nausea chills body ache sweating,Glaucoma
+weight loss anxiety sweating palpitations severe mild loss of appetite,Hyperthyroidism
+tremor stiffness slow movement chills persistent dizziness,Parkinson's Disease
+itching skin rash white patches fatigue nausea vomiting,Fungal Infection
+frequent urination excessive thirst weight loss nausea chills loss of appetite,Diabetes
+dry cough fever breathing difficulty severe body ache persistent,COVID-19
+runny nose sneezing itchy eyes weakness chills severe,Allergic Rhinitis
+high fever headache body pain fatigue headache loss of appetite persistent,Viral Fever
+continuous fever abdominal pain weakness body ache severe vomiting,Typhoid
+fever with chills sweating nausea headache mild sweating,Malaria
+continuous fever abdominal pain weakness mild fatigue chills,Typhoid
+continuous fever abdominal pain weakness chills severe nausea,Typhoid
+burning urination pelvic pain fever nausea sweating severe,Urinary Tract Infection
+weight gain fatigue cold intolerance chills vomiting mild,Hypothyroidism
+fear anxiety sweating trembling severe nausea fatigue,Anxiety Disorder
+vomiting abdominal cramps food poisoning sweating nausea weakness,Food Poisoning
+leg swelling pain redness headache chills body ache,Deep Vein Thrombosis
+burning urination pelvic pain fever body ache dizziness fatigue,Urinary Tract Infection
+fear anxiety sweating trembling sweating nausea dizziness,Anxiety Disorder
+fear anxiety sweating trembling nausea persistent vomiting,Anxiety Disorder
+headache nausea sensitivity to light headache dizziness severe,Migraine
+high fever severe headache eye pain joint pain rash chills persistent fatigue,Dengue
+chest pain shortness of breath sweating body ache sweating severe,Heart Attack
+weight loss anxiety sweating palpitations dizziness fatigue sweating,Hyperthyroidism
+fear anxiety sweating trembling severe dizziness sweating,Anxiety Disorder
+vision loss headache nausea fatigue body ache sweating,Glaucoma
+persistent cough weight loss night sweats dizziness persistent vomiting,Tuberculosis
+shortness of breath wheezing chest tightness nausea dizziness persistent,Asthma
+shortness of breath wheezing chest tightness vomiting sweating loss of appetite,Asthma
+fever with chills sweating nausea fatigue chills mild,Malaria
+fever cough cold sore throat mild weakness chills,Common Cold
+ear pain discharge hearing loss persistent body ache vomiting,Ear Infection
+vomiting abdominal cramps food poisoning weakness fatigue loss of appetite,Food Poisoning
+frequent urination excessive thirst weight loss loss of appetite body ache headache,Diabetes
+memory loss confusion disorientation body ache chills mild,Alzheimer's Disease
+vision loss headache nausea sweating dizziness weakness,Glaucoma
+continuous fever abdominal pain weakness dizziness loss of appetite weakness,Typhoid
+fear anxiety sweating trembling nausea mild headache,Anxiety Disorder
+skin rash itching redness swelling weakness fatigue loss of appetite,Allergy
+sore throat difficulty swallowing fever mild dizziness persistent,Tonsillitis
+joint pain stiffness swelling body ache nausea headache,Arthritis
+continuous fever abdominal pain weakness vomiting weakness sweating,Typhoid
+skin rash itching redness swelling loss of appetite weakness chills,Allergy
+persistent sadness loss of interest fatigue vomiting nausea mild,Depression
+chest pain shortness of breath sweating nausea dizziness sweating,Heart Attack
+dry cough fever breathing difficulty weakness vomiting chills,COVID-19
+headache nausea sensitivity to light persistent vomiting severe,Migraine
+shortness of breath wheezing chest tightness dizziness body ache fatigue,Asthma
+skin rash itching redness swelling body ache headache sweating,Allergy
+ear pain discharge hearing loss severe dizziness chills,Ear Infection
+weight loss anxiety sweating palpitations headache body ache persistent,Hyperthyroidism
+chest pain shortness of breath sweating loss of appetite headache persistent,Heart Attack
+frequent urination excessive thirst weight loss chills loss of appetite nausea,Diabetes
+persistent cough weight loss night sweats headache fatigue mild,Tuberculosis
+skin rash itching redness swelling fatigue chills persistent,Allergy
+weight loss anxiety sweating palpitations persistent dizziness loss of appetite,Hyperthyroidism
+high fever severe headache eye pain joint pain rash chills mild severe,Dengue
+persistent sadness loss of interest fatigue vomiting headache chills,Depression
+fever with chills sweating nausea mild vomiting weakness,Malaria
+leg swelling pain redness dizziness fatigue vomiting,Deep Vein Thrombosis
+persistent cough weight loss night sweats fatigue severe headache,Tuberculosis
+weight loss anxiety sweating palpitations chills loss of appetite vomiting,Hyperthyroidism
+tremor stiffness slow movement sweating loss of appetite weakness,Parkinson's Disease
+leg swelling pain redness mild loss of appetite weakness,Deep Vein Thrombosis
+high fever severe headache eye pain joint pain rash nausea persistent vomiting,Dengue
+shortness of breath wheezing chest tightness fatigue weakness body ache,Asthma
+memory loss confusion disorientation body ache dizziness vomiting,Alzheimer's Disease
+ear pain discharge hearing loss fatigue headache persistent,Ear Infection
+itching skin rash white patches fatigue severe mild,Fungal Infection
+abdominal pain diarrhea vomiting dehydration persistent weakness body ache,Gastroenteritis
+sore throat difficulty swallowing fever persistent headache body ache,Tonsillitis
+vision loss headache nausea dizziness headache severe,Glaucoma
+ear pain discharge hearing loss nausea loss of appetite dizziness,Ear Infection
+joint pain stiffness swelling mild nausea headache,Arthritis
+weight gain fatigue cold intolerance persistent mild nausea,Hypothyroidism
+fever cough cold sore throat weakness loss of appetite body ache,Common Cold
+abdominal pain diarrhea vomiting dehydration sweating persistent loss of appetite,Gastroenteritis
+persistent sadness loss of interest fatigue weakness body ache vomiting,Depression
+chest pain shortness of breath sweating mild severe sweating,Heart Attack
+fear anxiety sweating trembling body ache loss of appetite persistent,Anxiety Disorder
+joint pain stiffness swelling loss of appetite vomiting chills,Arthritis
+burning urination pelvic pain fever chills fatigue persistent,Urinary Tract Infection
+vomiting abdominal cramps food poisoning dizziness headache nausea,Food Poisoning
+weight loss anxiety sweating palpitations dizziness vomiting nausea,Hyperthyroidism
+yellow skin dark urine fatigue chills headache fatigue,Jaundice
+high fever headache body pain fatigue sweating persistent fatigue,Viral Fever
+runny nose sneezing itchy eyes weakness body ache severe,Allergic Rhinitis
+vision loss headache nausea headache nausea chills,Glaucoma
+joint pain stiffness swelling mild headache body ache,Arthritis
+chest pain shortness of breath sweating weakness fatigue sweating,Heart Attack
+shortness of breath wheezing chest tightness sweating nausea loss of appetite,Asthma
+abdominal pain diarrhea vomiting dehydration loss of appetite body ache persistent,Gastroenteritis
+weight loss anxiety sweating palpitations body ache persistent sweating,Hyperthyroidism
+sore throat difficulty swallowing fever headache chills body ache,Tonsillitis
+leg swelling pain redness body ache fatigue dizziness,Deep Vein Thrombosis
+weight loss anxiety sweating palpitations weakness severe persistent,Hyperthyroidism
+fear anxiety sweating trembling severe loss of appetite nausea,Anxiety Disorder
+yellow skin dark urine fatigue headache fatigue chills,Jaundice
+fear anxiety sweating trembling mild persistent chills,Anxiety Disorder
+fever cough cold sore throat weakness vomiting headache,Common Cold
+vision loss headache nausea severe body ache fatigue,Glaucoma
+weight gain fatigue cold intolerance mild weakness fatigue,Hypothyroidism
+tremor stiffness slow movement dizziness vomiting fatigue,Parkinson's Disease
+burning urination pelvic pain fever headache severe fatigue,Urinary Tract Infection
+high fever headache body pain fatigue sweating persistent vomiting,Viral Fever
+fever cough cold sore throat headache nausea vomiting,Common Cold
+abdominal pain diarrhea vomiting dehydration dizziness severe mild,Gastroenteritis
+itching skin rash white patches persistent chills dizziness,Fungal Infection
+itching skin rash white patches fatigue nausea vomiting,Fungal Infection
+shortness of breath wheezing chest tightness chills headache fatigue,Asthma
+fever with chills sweating nausea loss of appetite mild fatigue,Malaria
+yellow skin dark urine fatigue loss of appetite chills weakness,Jaundice
+bone pain fractures weakness persistent chills dizziness,Osteoporosis
+yellow skin dark urine fatigue dizziness sweating persistent,Jaundice
+persistent sadness loss of interest fatigue dizziness loss of appetite weakness,Depression
+weight loss anxiety sweating palpitations sweating chills dizziness,Hyperthyroidism
+high fever severe headache eye pain joint pain rash chills vomiting loss of appetite,Dengue
+skin rash itching redness swelling mild fatigue weakness,Allergy
+bone pain fractures weakness persistent weakness headache,Osteoporosis
+tremor stiffness slow movement severe vomiting chills,Parkinson's Disease
+vomiting abdominal cramps food poisoning fatigue mild loss of appetite,Food Poisoning
+itching skin rash white patches persistent loss of appetite headache,Fungal Infection
+fever cough cold sore throat dizziness weakness severe,Common Cold
+continuous fever abdominal pain weakness mild headache sweating,Typhoid
+abdominal pain diarrhea vomiting dehydration loss of appetite chills persistent,Gastroenteritis
+shortness of breath wheezing chest tightness severe nausea persistent,Asthma
+runny nose sneezing itchy eyes loss of appetite chills headache,Allergic Rhinitis
+fever with chills sweating nausea headache dizziness fatigue,Malaria
+bone pain fractures weakness vomiting dizziness persistent,Osteoporosis
+fever with chills sweating nausea severe persistent loss of appetite,Malaria
+yellow skin dark urine fatigue loss of appetite weakness body ache,Jaundice
+leg swelling pain redness dizziness severe body ache,Deep Vein Thrombosis
+vomiting abdominal cramps food poisoning persistent dizziness sweating,Food Poisoning
+frequent urination excessive thirst weight loss fatigue mild weakness,Diabetes
+ear pain discharge hearing loss loss of appetite body ache fatigue,Ear Infection
+dry cough fever breathing difficulty fatigue body ache weakness,COVID-19
+high fever headache body pain fatigue nausea dizziness fatigue,Viral Fever
+bone pain fractures weakness headache persistent sweating,Osteoporosis
+itching skin rash white patches headache mild nausea,Fungal Infection
+skin rash itching redness swelling mild loss of appetite vomiting,Allergy
+joint pain stiffness swelling persistent dizziness fatigue,Arthritis
+skin rash itching redness swelling fatigue dizziness vomiting,Allergy
+weight loss anxiety sweating palpitations dizziness headache persistent,Hyperthyroidism
+bone pain fractures weakness vomiting persistent nausea,Osteoporosis
+weight loss anxiety sweating palpitations nausea loss of appetite body ache,Hyperthyroidism
+weight loss anxiety sweating palpitations severe headache dizziness,Hyperthyroidism
+persistent cough weight loss night sweats vomiting headache weakness,Tuberculosis
+high fever severe headache eye pain joint pain rash chills body ache loss of appetite,Dengue
+weight gain fatigue cold intolerance mild dizziness severe,Hypothyroidism
+persistent cough weight loss night sweats sweating fatigue nausea,Tuberculosis
+continuous fever abdominal pain weakness loss of appetite fatigue body ache,Typhoid
+frequent urination excessive thirst weight loss fatigue nausea chills,Diabetes
+frequent urination excessive thirst weight loss fatigue severe sweating,Diabetes
+tremor stiffness slow movement severe weakness loss of appetite,Parkinson's Disease
+headache nausea sensitivity to light mild dizziness sweating,Migraine
+fear anxiety sweating trembling headache fatigue mild,Anxiety Disorder
+weight loss anxiety sweating palpitations severe nausea chills,Hyperthyroidism
+high fever severe headache eye pain joint pain rash weakness nausea dizziness,Dengue
+fever cough cold sore throat persistent sweating severe,Common Cold
+memory loss confusion disorientation fatigue chills weakness,Alzheimer's Disease
+dry cough fever breathing difficulty loss of appetite mild severe,COVID-19
+yellow skin dark urine fatigue nausea headache fatigue,Jaundice
+chest pain shortness of breath sweating mild fatigue headache,Heart Attack
+itching skin rash white patches headache severe vomiting,Fungal Infection
+persistent sadness loss of interest fatigue dizziness fatigue sweating,Depression
+shortness of breath wheezing chest tightness sweating chills body ache,Asthma
+tremor stiffness slow movement severe weakness loss of appetite,Parkinson's Disease
+joint pain stiffness swelling sweating mild severe,Arthritis
+vision loss headache nausea persistent vomiting dizziness,Glaucoma
+chest pain shortness of breath sweating fatigue mild severe,Heart Attack
+yellow skin dark urine fatigue severe chills loss of appetite,Jaundice
+persistent sadness loss of interest fatigue persistent loss of appetite chills,Depression
+persistent cough weight loss night sweats fatigue headache nausea,Tuberculosis
+persistent cough weight loss night sweats dizziness weakness body ache,Tuberculosis
+yellow skin dark urine fatigue chills sweating persistent,Jaundice
+tremor stiffness slow movement persistent dizziness body ache,Parkinson's Disease
+tremor stiffness slow movement mild dizziness weakness,Parkinson's Disease
+weight gain fatigue cold intolerance loss of appetite body ache vomiting,Hypothyroidism
+abdominal pain diarrhea vomiting dehydration weakness sweating nausea,Gastroenteritis
+sore throat difficulty swallowing fever mild weakness fatigue,Tonsillitis
+runny nose sneezing itchy eyes severe nausea body ache,Allergic Rhinitis
+tremor stiffness slow movement headache body ache vomiting,Parkinson's Disease
+runny nose sneezing itchy eyes dizziness vomiting body ache,Allergic Rhinitis
+weight loss anxiety sweating palpitations fatigue persistent vomiting,Hyperthyroidism
+vomiting abdominal cramps food poisoning weakness sweating vomiting,Food Poisoning
+itching skin rash white patches body ache loss of appetite dizziness,Fungal Infection
+high fever headache body pain fatigue sweating weakness body ache,Viral Fever
+persistent sadness loss of interest fatigue persistent body ache weakness,Depression
+itching skin rash white patches dizziness weakness severe,Fungal Infection
+high fever severe headache eye pain joint pain rash severe weakness body ache,Dengue
+weight loss anxiety sweating palpitations chills severe dizziness,Hyperthyroidism
+vomiting abdominal cramps food poisoning persistent weakness body ache,Food Poisoning
+weight loss anxiety sweating palpitations vomiting body ache dizziness,Hyperthyroidism
+weight gain fatigue cold intolerance fatigue weakness chills,Hypothyroidism
+bone pain fractures weakness severe dizziness loss of appetite,Osteoporosis
+fever cough cold sore throat weakness vomiting sweating,Common Cold
+burning urination pelvic pain fever vomiting fatigue sweating,Urinary Tract Infection
+fever with chills sweating nausea fatigue weakness persistent,Malaria
+frequent urination excessive thirst weight loss fatigue weakness severe,Diabetes
+joint pain stiffness swelling chills persistent severe,Arthritis
+tremor stiffness slow movement body ache persistent vomiting,Parkinson's Disease
+high fever severe headache eye pain joint pain rash severe nausea weakness,Dengue
+leg swelling pain redness sweating mild body ache,Deep Vein Thrombosis
+itching skin rash white patches mild loss of appetite headache,Fungal Infection
+chest pain shortness of breath sweating weakness nausea mild,Heart Attack
+leg swelling pain redness persistent severe fatigue,Deep Vein Thrombosis
+tremor stiffness slow movement weakness persistent nausea,Parkinson's Disease
+bone pain fractures weakness chills weakness loss of appetite,Osteoporosis
+high fever headache body pain fatigue persistent mild body ache,Viral Fever
+vomiting abdominal cramps food poisoning headache weakness chills,Food Poisoning
+fever with chills sweating nausea persistent headache loss of appetite,Malaria
+frequent urination excessive thirst weight loss vomiting headache chills,Diabetes
+tremor stiffness slow movement nausea sweating severe,Parkinson's Disease
+fever with chills sweating nausea severe mild nausea,Malaria
+vision loss headache nausea nausea sweating severe,Glaucoma
+headache nausea sensitivity to light body ache vomiting mild,Migraine
+tremor stiffness slow movement loss of appetite mild dizziness,Parkinson's Disease
+leg swelling pain redness vomiting mild dizziness,Deep Vein Thrombosis
+continuous fever abdominal pain weakness persistent mild chills,Typhoid
+vision loss headache nausea loss of appetite weakness body ache,Glaucoma
+high fever severe headache eye pain joint pain rash chills mild loss of appetite,Dengue
+persistent sadness loss of interest fatigue vomiting headache persistent,Depression
+tremor stiffness slow movement nausea loss of appetite dizziness,Parkinson's Disease
+burning urination pelvic pain fever persistent fatigue nausea,Urinary Tract Infection
+ear pain discharge hearing loss sweating loss of appetite body ache,Ear Infection
+continuous fever abdominal pain weakness fatigue vomiting sweating,Typhoid
+dry cough fever breathing difficulty headache mild sweating,COVID-19
+continuous fever abdominal pain weakness persistent loss of appetite chills,Typhoid
+tremor stiffness slow movement mild nausea loss of appetite,Parkinson's Disease
+bone pain fractures weakness nausea fatigue mild,Osteoporosis
+persistent cough weight loss night sweats dizziness loss of appetite sweating,Tuberculosis
+continuous fever abdominal pain weakness chills fatigue vomiting,Typhoid
+vision loss headache nausea dizziness body ache persistent,Glaucoma
+abdominal pain diarrhea vomiting dehydration persistent vomiting fatigue,Gastroenteritis
+fear anxiety sweating trembling severe body ache loss of appetite,Anxiety Disorder
+continuous fever abdominal pain weakness weakness fatigue dizziness,Typhoid
+fear anxiety sweating trembling weakness persistent nausea,Anxiety Disorder
+itching skin rash white patches nausea chills sweating,Fungal Infection
+dry cough fever breathing difficulty body ache dizziness sweating,COVID-19
+leg swelling pain redness fatigue sweating severe,Deep Vein Thrombosis
+persistent sadness loss of interest fatigue chills loss of appetite headache,Depression
+frequent urination excessive thirst weight loss severe vomiting dizziness,Diabetes
+high fever severe headache eye pain joint pain rash body ache sweating fatigue,Dengue
+ear pain discharge hearing loss nausea persistent vomiting,Ear Infection
+weight gain fatigue cold intolerance fatigue nausea persistent,Hypothyroidism
+abdominal pain diarrhea vomiting dehydration weakness mild dizziness,Gastroenteritis
+ear pain discharge hearing loss mild severe vomiting,Ear Infection
+bone pain fractures weakness fatigue persistent dizziness,Osteoporosis
+chest pain shortness of breath sweating chills headache loss of appetite,Heart Attack
+burning urination pelvic pain fever dizziness sweating persistent,Urinary Tract Infection
+skin rash itching redness swelling persistent headache vomiting,Allergy
+vomiting abdominal cramps food poisoning mild vomiting severe,Food Poisoning
+headache nausea sensitivity to light severe vomiting sweating,Migraine
+sore throat difficulty swallowing fever headache body ache weakness,Tonsillitis
+fever with chills sweating nausea severe vomiting sweating,Malaria
+skin rash itching redness swelling sweating severe dizziness,Allergy
+weight loss anxiety sweating palpitations severe loss of appetite dizziness,Hyperthyroidism
+yellow skin dark urine fatigue headache nausea loss of appetite,Jaundice
+itching skin rash white patches dizziness body ache severe,Fungal Infection
+memory loss confusion disorientation dizziness fatigue nausea,Alzheimer's Disease
+leg swelling pain redness headache sweating weakness,Deep Vein Thrombosis
+weight loss anxiety sweating palpitations loss of appetite chills fatigue,Hyperthyroidism
+itching skin rash white patches fatigue chills body ache,Fungal Infection
+chest pain shortness of breath sweating severe nausea mild,Heart Attack
+headache nausea sensitivity to light persistent loss of appetite weakness,Migraine
+dry cough fever breathing difficulty persistent severe dizziness,COVID-19
+skin rash itching redness swelling vomiting chills mild,Allergy
+weight loss anxiety sweating palpitations weakness chills mild,Hyperthyroidism
+memory loss confusion disorientation persistent body ache headache,Alzheimer's Disease
+frequent urination excessive thirst weight loss severe body ache headache,Diabetes
+vision loss headache nausea body ache dizziness fatigue,Glaucoma
+weight gain fatigue cold intolerance nausea vomiting headache,Hypothyroidism
+memory loss confusion disorientation dizziness mild sweating,Alzheimer's Disease
+yellow skin dark urine fatigue headache mild loss of appetite,Jaundice
+vomiting abdominal cramps food poisoning loss of appetite body ache chills,Food Poisoning
+high fever severe headache eye pain joint pain rash loss of appetite mild headache,Dengue
+weight gain fatigue cold intolerance chills sweating body ache,Hypothyroidism
+vomiting abdominal cramps food poisoning fatigue chills weakness,Food Poisoning
+runny nose sneezing itchy eyes mild sweating headache,Allergic Rhinitis
+memory loss confusion disorientation weakness severe chills,Alzheimer's Disease
+memory loss confusion disorientation headache persistent body ache,Alzheimer's Disease
+itching skin rash white patches weakness persistent severe,Fungal Infection
+bone pain fractures weakness chills body ache vomiting,Osteoporosis
+vomiting abdominal cramps food poisoning loss of appetite sweating vomiting,Food Poisoning
+leg swelling pain redness body ache nausea dizziness,Deep Vein Thrombosis
+sore throat difficulty swallowing fever weakness dizziness chills,Tonsillitis
+itching skin rash white patches body ache fatigue loss of appetite,Fungal Infection
+frequent urination excessive thirst weight loss nausea dizziness severe,Diabetes
+memory loss confusion disorientation severe mild nausea,Alzheimer's Disease
+fear anxiety sweating trembling persistent weakness loss of appetite,Anxiety Disorder
+ear pain discharge hearing loss sweating body ache weakness,Ear Infection
+ear pain discharge hearing loss sweating dizziness loss of appetite,Ear Infection
+fever with chills sweating nausea headache mild fatigue,Malaria
+burning urination pelvic pain fever sweating loss of appetite severe,Urinary Tract Infection
+dry cough fever breathing difficulty body ache chills vomiting,COVID-19
+yellow skin dark urine fatigue fatigue chills weakness,Jaundice
+itching skin rash white patches sweating persistent severe,Fungal Infection
+sore throat difficulty swallowing fever weakness fatigue chills,Tonsillitis
+fever cough cold sore throat nausea mild body ache,Common Cold
+tremor stiffness slow movement dizziness severe loss of appetite,Parkinson's Disease
+headache nausea sensitivity to light nausea vomiting body ache,Migraine
+ear pain discharge hearing loss chills body ache severe,Ear Infection
+weight gain fatigue cold intolerance vomiting body ache chills,Hypothyroidism
+shortness of breath wheezing chest tightness body ache weakness severe,Asthma
+headache nausea sensitivity to light mild sweating chills,Migraine
+high fever headache body pain fatigue sweating fatigue headache,Viral Fever
+runny nose sneezing itchy eyes persistent weakness body ache,Allergic Rhinitis
+continuous fever abdominal pain weakness vomiting weakness loss of appetite,Typhoid
+weight loss anxiety sweating palpitations body ache headache chills,Hyperthyroidism
+joint pain stiffness swelling vomiting headache body ache,Arthritis
+headache nausea sensitivity to light headache severe persistent,Migraine
+weight gain fatigue cold intolerance dizziness vomiting persistent,Hypothyroidism
+weight loss anxiety sweating palpitations dizziness headache weakness,Hyperthyroidism
+fear anxiety sweating trembling headache chills fatigue,Anxiety Disorder
+weight loss anxiety sweating palpitations weakness vomiting nausea,Hyperthyroidism
+fever with chills sweating nausea severe fatigue vomiting,Malaria
+sore throat difficulty swallowing fever fatigue dizziness nausea,Tonsillitis
+high fever severe headache eye pain joint pain rash weakness mild loss of appetite,Dengue
+continuous fever abdominal pain weakness persistent mild severe,Typhoid
+fever cough cold sore throat mild vomiting headache,Common Cold
+vomiting abdominal cramps food poisoning dizziness severe fatigue,Food Poisoning
+vision loss headache nausea persistent mild headache,Glaucoma
+high fever severe headache eye pain joint pain rash vomiting weakness mild,Dengue
+leg swelling pain redness nausea vomiting headache,Deep Vein Thrombosis
+persistent sadness loss of interest fatigue chills severe weakness,Depression
+fever cough cold sore throat mild headache fatigue,Common Cold
+skin rash itching redness swelling mild severe headache,Allergy
+bone pain fractures weakness loss of appetite vomiting mild,Osteoporosis
+sore throat difficulty swallowing fever persistent nausea mild,Tonsillitis
+itching skin rash white patches fatigue vomiting persistent,Fungal Infection
+bone pain fractures weakness loss of appetite dizziness chills,Osteoporosis
+memory loss confusion disorientation mild loss of appetite headache,Alzheimer's Disease
+shortness of breath wheezing chest tightness body ache dizziness fatigue,Asthma
+high fever headache body pain fatigue dizziness persistent weakness,Viral Fever
+sore throat difficulty swallowing fever body ache severe headache,Tonsillitis
+chest pain shortness of breath sweating body ache sweating vomiting,Heart Attack
+runny nose sneezing itchy eyes weakness nausea body ache,Allergic Rhinitis
+runny nose sneezing itchy eyes nausea severe mild,Allergic Rhinitis
+dry cough fever breathing difficulty nausea fatigue persistent,COVID-19
+vision loss headache nausea weakness chills headache,Glaucoma
+ear pain discharge hearing loss mild body ache headache,Ear Infection
+runny nose sneezing itchy eyes loss of appetite severe headache,Allergic Rhinitis
+yellow skin dark urine fatigue severe body ache weakness,Jaundice
+bone pain fractures weakness nausea dizziness headache,Osteoporosis
+burning urination pelvic pain fever chills weakness mild,Urinary Tract Infection
+joint pain stiffness swelling headache chills weakness,Arthritis
+persistent sadness loss of interest fatigue body ache fatigue sweating,Depression
+headache nausea sensitivity to light fatigue loss of appetite persistent,Migraine
+bone pain fractures weakness vomiting headache dizziness,Osteoporosis
+memory loss confusion disorientation headache persistent mild,Alzheimer's Disease
+fever cough cold sore throat nausea weakness mild,Common Cold
+vision loss headache nausea fatigue severe weakness,Glaucoma
+tremor stiffness slow movement sweating mild persistent,Parkinson's Disease
+dry cough fever breathing difficulty loss of appetite dizziness persistent,COVID-19
+headache nausea sensitivity to light persistent fatigue dizziness,Migraine
+high fever severe headache eye pain joint pain rash nausea persistent severe,Dengue
+runny nose sneezing itchy eyes persistent body ache dizziness,Allergic Rhinitis
+persistent cough weight loss night sweats weakness body ache sweating,Tuberculosis
+high fever headache body pain fatigue nausea mild fatigue,Viral Fever
+skin rash itching redness swelling dizziness fatigue vomiting,Allergy
+chest pain shortness of breath sweating vomiting body ache severe,Heart Attack
+vision loss headache nausea nausea fatigue vomiting,Glaucoma
+joint pain stiffness swelling loss of appetite severe weakness,Arthritis
+vomiting abdominal cramps food poisoning loss of appetite persistent fatigue,Food Poisoning
+fever with chills sweating nausea nausea weakness chills,Malaria
+memory loss confusion disorientation fatigue sweating loss of appetite,Alzheimer's Disease
+continuous fever abdominal pain weakness fatigue nausea loss of appetite,Typhoid
+weight gain fatigue cold intolerance vomiting persistent nausea,Hypothyroidism
+vomiting abdominal cramps food poisoning persistent fatigue weakness,Food Poisoning
+memory loss confusion disorientation sweating loss of appetite vomiting,Alzheimer's Disease
+continuous fever abdominal pain weakness dizziness nausea chills,Typhoid
+abdominal pain diarrhea vomiting dehydration mild headache chills,Gastroenteritis
+joint pain stiffness swelling loss of appetite severe mild,Arthritis
+skin rash itching redness swelling nausea headache vomiting,Allergy
+persistent cough weight loss night sweats fatigue body ache severe,Tuberculosis
+weight gain fatigue cold intolerance headache fatigue severe,Hypothyroidism
+skin rash itching redness swelling body ache nausea dizziness,Allergy
+high fever headache body pain fatigue dizziness loss of appetite headache,Viral Fever
+yellow skin dark urine fatigue sweating severe fatigue,Jaundice
+skin rash itching redness swelling fatigue severe nausea,Allergy
+leg swelling pain redness severe fatigue mild,Deep Vein Thrombosis
+continuous fever abdominal pain weakness severe nausea chills,Typhoid
+continuous fever abdominal pain weakness chills dizziness loss of appetite,Typhoid
+headache nausea sensitivity to light persistent severe body ache,Migraine
+fever with chills sweating nausea body ache fatigue nausea,Malaria
+tremor stiffness slow movement chills headache body ache,Parkinson's Disease
+fear anxiety sweating trembling vomiting nausea fatigue,Anxiety Disorder
+chest pain shortness of breath sweating fatigue headache body ache,Heart Attack
+leg swelling pain redness headache mild severe,Deep Vein Thrombosis
+burning urination pelvic pain fever body ache loss of appetite fatigue,Urinary Tract Infection
+continuous fever abdominal pain weakness loss of appetite sweating dizziness,Typhoid
+frequent urination excessive thirst weight loss persistent severe dizziness,Diabetes
+weight gain fatigue cold intolerance dizziness loss of appetite nausea,Hypothyroidism
+tremor stiffness slow movement chills weakness loss of appetite,Parkinson's Disease
+high fever headache body pain fatigue headache mild body ache,Viral Fever
+leg swelling pain redness weakness chills mild,Deep Vein Thrombosis
+sore throat difficulty swallowing fever persistent headache weakness,Tonsillitis
+itching skin rash white patches sweating fatigue body ache,Fungal Infection
+sore throat difficulty swallowing fever fatigue weakness sweating,Tonsillitis
+skin rash itching redness swelling mild headache dizziness,Allergy
+fever cough cold sore throat mild chills body ache,Common Cold
+yellow skin dark urine fatigue persistent chills headache,Jaundice
+runny nose sneezing itchy eyes fatigue weakness body ache,Allergic Rhinitis
+sore throat difficulty swallowing fever body ache persistent dizziness,Tonsillitis
+joint pain stiffness swelling loss of appetite severe weakness,Arthritis
+chest pain shortness of breath sweating weakness loss of appetite vomiting,Heart Attack
+bone pain fractures weakness severe loss of appetite mild,Osteoporosis
+dry cough fever breathing difficulty persistent fatigue nausea,COVID-19
+yellow skin dark urine fatigue severe mild body ache,Jaundice
+sore throat difficulty swallowing fever nausea body ache fatigue,Tonsillitis
+high fever headache body pain fatigue nausea mild headache,Viral Fever
+vision loss headache nausea body ache vomiting severe,Glaucoma
+bone pain fractures weakness chills loss of appetite fatigue,Osteoporosis
+vomiting abdominal cramps food poisoning body ache vomiting sweating,Food Poisoning
+dry cough fever breathing difficulty persistent dizziness fatigue,COVID-19
+bone pain fractures weakness persistent weakness mild,Osteoporosis
+persistent cough weight loss night sweats dizziness sweating nausea,Tuberculosis
+bone pain fractures weakness sweating mild nausea,Osteoporosis
+tremor stiffness slow movement vomiting dizziness chills,Parkinson's Disease
+continuous fever abdominal pain weakness sweating loss of appetite weakness,Typhoid
+persistent sadness loss of interest fatigue severe body ache chills,Depression
+sore throat difficulty swallowing fever persistent vomiting body ache,Tonsillitis
+fever with chills sweating nausea persistent fatigue loss of appetite,Malaria
+dry cough fever breathing difficulty sweating fatigue headache,COVID-19
+vision loss headache nausea loss of appetite fatigue body ache,Glaucoma
+yellow skin dark urine fatigue loss of appetite mild chills,Jaundice
+dry cough fever breathing difficulty persistent loss of appetite nausea,COVID-19
+joint pain stiffness swelling sweating persistent nausea,Arthritis
+fear anxiety sweating trembling weakness fatigue persistent,Anxiety Disorder
+runny nose sneezing itchy eyes fatigue loss of appetite body ache,Allergic Rhinitis
+high fever severe headache eye pain joint pain rash severe fatigue vomiting,Dengue
+abdominal pain diarrhea vomiting dehydration persistent vomiting nausea,Gastroenteritis
+burning urination pelvic pain fever weakness headache nausea,Urinary Tract Infection
+burning urination pelvic pain fever nausea dizziness persistent,Urinary Tract Infection
+skin rash itching redness swelling fatigue dizziness vomiting,Allergy
+memory loss confusion disorientation loss of appetite headache mild,Alzheimer's Disease
+persistent cough weight loss night sweats vomiting severe mild,Tuberculosis
+abdominal pain diarrhea vomiting dehydration severe persistent dizziness,Gastroenteritis
+high fever headache body pain fatigue mild chills vomiting,Viral Fever
+abdominal pain diarrhea vomiting dehydration weakness loss of appetite nausea,Gastroenteritis
+fear anxiety sweating trembling chills headache fatigue,Anxiety Disorder
+fever with chills sweating nausea vomiting severe persistent,Malaria
+fever cough cold sore throat nausea sweating headache,Common Cold
+leg swelling pain redness chills nausea headache,Deep Vein Thrombosis
+weight gain fatigue cold intolerance fatigue persistent vomiting,Hypothyroidism
+tremor stiffness slow movement severe nausea loss of appetite,Parkinson's Disease
+weight loss anxiety sweating palpitations severe vomiting mild,Hyperthyroidism
+weight loss anxiety sweating palpitations fatigue weakness chills,Hyperthyroidism
+continuous fever abdominal pain weakness severe headache dizziness,Typhoid
+sore throat difficulty swallowing fever headache chills mild,Tonsillitis
+abdominal pain diarrhea vomiting dehydration persistent fatigue dizziness,Gastroenteritis
+weight gain fatigue cold intolerance chills body ache vomiting,Hypothyroidism
+skin rash itching redness swelling vomiting persistent mild,Allergy
+continuous fever abdominal pain weakness headache body ache chills,Typhoid
+continuous fever abdominal pain weakness nausea chills loss of appetite,Typhoid
+itching skin rash white patches headache loss of appetite body ache,Fungal Infection
+dry cough fever breathing difficulty sweating loss of appetite weakness,COVID-19
+vomiting abdominal cramps food poisoning body ache loss of appetite chills,Food Poisoning
+dry cough fever breathing difficulty persistent sweating loss of appetite,COVID-19
+skin rash itching redness swelling headache chills persistent,Allergy
+memory loss confusion disorientation fatigue sweating loss of appetite,Alzheimer's Disease
+high fever headache body pain fatigue persistent sweating body ache,Viral Fever
+weight gain fatigue cold intolerance loss of appetite chills sweating,Hypothyroidism
+tremor stiffness slow movement weakness mild dizziness,Parkinson's Disease
+continuous fever abdominal pain weakness nausea chills headache,Typhoid
+high fever headache body pain fatigue sweating headache weakness,Viral Fever
+ear pain discharge hearing loss vomiting loss of appetite body ache,Ear Infection
+fever with chills sweating nausea severe dizziness fatigue,Malaria
+fever cough cold sore throat weakness fatigue sweating,Common Cold
+chest pain shortness of breath sweating mild chills nausea,Heart Attack
+headache nausea sensitivity to light weakness persistent headache,Migraine
+persistent sadness loss of interest fatigue fatigue weakness dizziness,Depression
+memory loss confusion disorientation persistent weakness dizziness,Alzheimer's Disease
+joint pain stiffness swelling mild chills fatigue,Arthritis
+bone pain fractures weakness dizziness chills persistent,Osteoporosis
+ear pain discharge hearing loss weakness severe nausea,Ear Infection
+persistent sadness loss of interest fatigue dizziness nausea vomiting,Depression
+persistent sadness loss of interest fatigue mild loss of appetite dizziness,Depression
+continuous fever abdominal pain weakness loss of appetite dizziness mild,Typhoid
+chest pain shortness of breath sweating vomiting persistent weakness,Heart Attack
+persistent sadness loss of interest fatigue headache body ache chills,Depression
+weight loss anxiety sweating palpitations fatigue vomiting nausea,Hyperthyroidism
+chest pain shortness of breath sweating fatigue nausea severe,Heart Attack
+bone pain fractures weakness weakness nausea fatigue,Osteoporosis
+vomiting abdominal cramps food poisoning loss of appetite body ache headache,Food Poisoning
+memory loss confusion disorientation mild weakness vomiting,Alzheimer's Disease
+burning urination pelvic pain fever fatigue body ache vomiting,Urinary Tract Infection
+high fever headache body pain fatigue vomiting dizziness sweating,Viral Fever
+weight gain fatigue cold intolerance dizziness vomiting fatigue,Hypothyroidism
+skin rash itching redness swelling severe dizziness mild,Allergy
+high fever headache body pain fatigue chills fatigue vomiting,Viral Fever
+skin rash itching redness swelling nausea weakness fatigue,Allergy
+persistent sadness loss of interest fatigue dizziness fatigue mild,Depression
+persistent cough weight loss night sweats mild loss of appetite persistent,Tuberculosis
+persistent cough weight loss night sweats nausea sweating loss of appetite,Tuberculosis
+fever cough cold sore throat dizziness chills body ache,Common Cold
+high fever severe headache eye pain joint pain rash weakness severe mild,Dengue
+vomiting abdominal cramps food poisoning severe dizziness body ache,Food Poisoning
+joint pain stiffness swelling headache vomiting sweating,Arthritis
+fever with chills sweating nausea sweating fatigue headache,Malaria
+shortness of breath wheezing chest tightness sweating severe nausea,Asthma
+joint pain stiffness swelling persistent loss of appetite nausea,Arthritis
+memory loss confusion disorientation vomiting headache mild,Alzheimer's Disease
+itching skin rash white patches fatigue weakness vomiting,Fungal Infection
+tremor stiffness slow movement nausea dizziness loss of appetite,Parkinson's Disease
+memory loss confusion disorientation severe vomiting dizziness,Alzheimer's Disease
+itching skin rash white patches fatigue weakness mild,Fungal Infection
+weight gain fatigue cold intolerance nausea mild headache,Hypothyroidism
+dry cough fever breathing difficulty nausea weakness chills,COVID-19
+itching skin rash white patches loss of appetite body ache severe,Fungal Infection
+memory loss confusion disorientation loss of appetite chills body ache,Alzheimer's Disease
+fever cough cold sore throat fatigue sweating chills,Common Cold
+dry cough fever breathing difficulty vomiting loss of appetite dizziness,COVID-19
+weight gain fatigue cold intolerance loss of appetite weakness headache,Hypothyroidism
+joint pain stiffness swelling sweating chills fatigue,Arthritis
+yellow skin dark urine fatigue headache loss of appetite persistent,Jaundice
+leg swelling pain redness loss of appetite mild nausea,Deep Vein Thrombosis
+burning urination pelvic pain fever chills loss of appetite mild,Urinary Tract Infection
+joint pain stiffness swelling body ache mild nausea,Arthritis
+continuous fever abdominal pain weakness persistent vomiting nausea,Typhoid
+high fever headache body pain fatigue nausea sweating persistent,Viral Fever
+skin rash itching redness swelling fatigue nausea persistent,Allergy
+skin rash itching redness swelling dizziness mild nausea,Allergy
+leg swelling pain redness mild body ache chills,Deep Vein Thrombosis
+fever cough cold sore throat loss of appetite chills headache,Common Cold
+tremor stiffness slow movement severe vomiting body ache,Parkinson's Disease
+bone pain fractures weakness loss of appetite weakness chills,Osteoporosis
+abdominal pain diarrhea vomiting dehydration fatigue chills weakness,Gastroenteritis
+memory loss confusion disorientation fatigue chills sweating,Alzheimer's Disease
+fear anxiety sweating trembling chills sweating persistent,Anxiety Disorder
+persistent sadness loss of interest fatigue weakness nausea vomiting,Depression
+ear pain discharge hearing loss sweating severe fatigue,Ear Infection
+ear pain discharge hearing loss body ache weakness chills,Ear Infection
+fever with chills sweating nausea weakness fatigue persistent,Malaria
+runny nose sneezing itchy eyes mild dizziness vomiting,Allergic Rhinitis
+fever cough cold sore throat fatigue vomiting severe,Common Cold
+runny nose sneezing itchy eyes persistent body ache mild,Allergic Rhinitis
+shortness of breath wheezing chest tightness chills severe nausea,Asthma
+leg swelling pain redness nausea headache severe,Deep Vein Thrombosis
+joint pain stiffness swelling weakness loss of appetite chills,Arthritis
+itching skin rash white patches chills vomiting fatigue,Fungal Infection
+runny nose sneezing itchy eyes weakness headache chills,Allergic Rhinitis
+shortness of breath wheezing chest tightness vomiting sweating persistent,Asthma
+skin rash itching redness swelling fatigue persistent body ache,Allergy
+fear anxiety sweating trembling dizziness severe persistent,Anxiety Disorder
+headache nausea sensitivity to light weakness mild sweating,Migraine
+continuous fever abdominal pain weakness severe fatigue sweating,Typhoid
+fear anxiety sweating trembling vomiting chills loss of appetite,Anxiety Disorder
+vision loss headache nausea fatigue severe body ache,Glaucoma
+headache nausea sensitivity to light fatigue dizziness loss of appetite,Migraine
+high fever headache body pain fatigue persistent weakness fatigue,Viral Fever
+ear pain discharge hearing loss dizziness mild chills,Ear Infection
+chest pain shortness of breath sweating nausea loss of appetite chills,Heart Attack
+burning urination pelvic pain fever nausea severe loss of appetite,Urinary Tract Infection
+continuous fever abdominal pain weakness mild severe sweating,Typhoid
+persistent cough weight loss night sweats nausea chills fatigue,Tuberculosis
+sore throat difficulty swallowing fever headache nausea sweating,Tonsillitis
+persistent cough weight loss night sweats dizziness vomiting mild,Tuberculosis
+chest pain shortness of breath sweating headache mild dizziness,Heart Attack
+weight gain fatigue cold intolerance sweating nausea weakness,Hypothyroidism
+continuous fever abdominal pain weakness body ache headache fatigue,Typhoid
+abdominal pain diarrhea vomiting dehydration mild vomiting fatigue,Gastroenteritis
+yellow skin dark urine fatigue headache chills dizziness,Jaundice
+dry cough fever breathing difficulty sweating dizziness mild,COVID-19
+weight loss anxiety sweating palpitations dizziness loss of appetite fatigue,Hyperthyroidism
+frequent urination excessive thirst weight loss nausea persistent vomiting,Diabetes
+runny nose sneezing itchy eyes weakness severe body ache,Allergic Rhinitis
+burning urination pelvic pain fever sweating severe loss of appetite,Urinary Tract Infection
+high fever severe headache eye pain joint pain rash weakness fatigue severe,Dengue
+high fever severe headache eye pain joint pain rash nausea loss of appetite persistent,Dengue
+tremor stiffness slow movement sweating loss of appetite severe,Parkinson's Disease
+leg swelling pain redness persistent mild fatigue,Deep Vein Thrombosis
+vision loss headache nausea fatigue body ache headache,Glaucoma
+dry cough fever breathing difficulty sweating mild nausea,COVID-19
+high fever severe headache eye pain joint pain rash vomiting body ache persistent,Dengue
+vomiting abdominal cramps food poisoning weakness sweating dizziness,Food Poisoning
+headache nausea sensitivity to light severe vomiting fatigue,Migraine
+chest pain shortness of breath sweating persistent body ache vomiting,Heart Attack
+fever with chills sweating nausea fatigue chills persistent,Malaria
+yellow skin dark urine fatigue loss of appetite fatigue vomiting,Jaundice
+headache nausea sensitivity to light nausea persistent vomiting,Migraine
+fever with chills sweating nausea dizziness headache nausea,Malaria
+continuous fever abdominal pain weakness weakness fatigue body ache,Typhoid
+fever cough cold sore throat loss of appetite headache sweating,Common Cold
+ear pain discharge hearing loss nausea persistent body ache,Ear Infection
+itching skin rash white patches nausea loss of appetite severe,Fungal Infection
+vomiting abdominal cramps food poisoning vomiting weakness severe,Food Poisoning
+fever cough cold sore throat headache severe weakness,Common Cold
+fear anxiety sweating trembling weakness dizziness chills,Anxiety Disorder
+yellow skin dark urine fatigue dizziness body ache sweating,Jaundice
+skin rash itching redness swelling sweating fatigue headache,Allergy
+memory loss confusion disorientation mild vomiting weakness,Alzheimer's Disease
+shortness of breath wheezing chest tightness sweating vomiting weakness,Asthma
+chest pain shortness of breath sweating body ache sweating chills,Heart Attack
+ear pain discharge hearing loss fatigue chills headache,Ear Infection
+ear pain discharge hearing loss vomiting loss of appetite chills,Ear Infection
+leg swelling pain redness mild dizziness chills,Deep Vein Thrombosis
+fever with chills sweating nausea dizziness vomiting fatigue,Malaria
+itching skin rash white patches sweating loss of appetite headache,Fungal Infection
+vision loss headache nausea fatigue vomiting persistent,Glaucoma
+frequent urination excessive thirst weight loss mild sweating dizziness,Diabetes
+yellow skin dark urine fatigue vomiting severe nausea,Jaundice
+shortness of breath wheezing chest tightness mild dizziness severe,Asthma
+tremor stiffness slow movement nausea sweating vomiting,Parkinson's Disease
+burning urination pelvic pain fever mild fatigue body ache,Urinary Tract Infection
+fear anxiety sweating trembling severe weakness chills,Anxiety Disorder
+frequent urination excessive thirst weight loss nausea headache loss of appetite,Diabetes
+high fever severe headache eye pain joint pain rash sweating headache body ache,Dengue
+runny nose sneezing itchy eyes body ache dizziness weakness,Allergic Rhinitis
+vomiting abdominal cramps food poisoning mild severe dizziness,Food Poisoning
+chest pain shortness of breath sweating dizziness weakness mild,Heart Attack
+skin rash itching redness swelling severe mild dizziness,Allergy
+vision loss headache nausea weakness nausea body ache,Glaucoma
+sore throat difficulty swallowing fever sweating body ache mild,Tonsillitis
+fear anxiety sweating trembling dizziness vomiting fatigue,Anxiety Disorder
+dry cough fever breathing difficulty dizziness severe vomiting,COVID-19
+fever cough cold sore throat weakness persistent sweating,Common Cold
+yellow skin dark urine fatigue nausea sweating persistent,Jaundice
+memory loss confusion disorientation chills nausea headache,Alzheimer's Disease
+vomiting abdominal cramps food poisoning severe headache body ache,Food Poisoning
+joint pain stiffness swelling severe persistent mild,Arthritis
+weight loss anxiety sweating palpitations vomiting loss of appetite body ache,Hyperthyroidism
+vision loss headache nausea weakness nausea headache,Glaucoma
+weight gain fatigue cold intolerance dizziness headache loss of appetite,Hypothyroidism
+high fever severe headache eye pain joint pain rash vomiting persistent headache,Dengue
+tremor stiffness slow movement severe persistent chills,Parkinson's Disease
+ear pain discharge hearing loss headache vomiting nausea,Ear Infection
+frequent urination excessive thirst weight loss headache dizziness chills,Diabetes
+sore throat difficulty swallowing fever mild headache persistent,Tonsillitis
+bone pain fractures weakness nausea loss of appetite body ache,Osteoporosis
+chest pain shortness of breath sweating chills fatigue nausea,Heart Attack
+yellow skin dark urine fatigue vomiting chills fatigue,Jaundice
+frequent urination excessive thirst weight loss weakness fatigue mild,Diabetes
+persistent cough weight loss night sweats dizziness vomiting mild,Tuberculosis
+shortness of breath wheezing chest tightness severe weakness sweating,Asthma
+bone pain fractures weakness mild fatigue headache,Osteoporosis
+tremor stiffness slow movement headache sweating loss of appetite,Parkinson's Disease
+continuous fever abdominal pain weakness body ache chills mild,Typhoid
+fever cough cold sore throat mild weakness nausea,Common Cold
+fever with chills sweating nausea severe nausea persistent,Malaria
+fever with chills sweating nausea headache dizziness persistent,Malaria
+burning urination pelvic pain fever fatigue persistent vomiting,Urinary Tract Infection
+persistent cough weight loss night sweats weakness fatigue mild,Tuberculosis
+burning urination pelvic pain fever chills body ache mild,Urinary Tract Infection
+fever with chills sweating nausea persistent dizziness weakness,Malaria
+sore throat difficulty swallowing fever loss of appetite severe mild,Tonsillitis
+fever with chills sweating nausea fatigue sweating persistent,Malaria
+burning urination pelvic pain fever fatigue headache mild,Urinary Tract Infection
+vomiting abdominal cramps food poisoning severe loss of appetite body ache,Food Poisoning
+headache nausea sensitivity to light severe body ache mild,Migraine
+frequent urination excessive thirst weight loss headache severe persistent,Diabetes
+sore throat difficulty swallowing fever body ache headache loss of appetite,Tonsillitis
+weight gain fatigue cold intolerance loss of appetite headache vomiting,Hypothyroidism
+continuous fever abdominal pain weakness severe body ache headache,Typhoid
+joint pain stiffness swelling sweating dizziness fatigue,Arthritis
+ear pain discharge hearing loss nausea mild chills,Ear Infection
+yellow skin dark urine fatigue vomiting nausea chills,Jaundice
+high fever headache body pain fatigue loss of appetite headache sweating,Viral Fever
+ear pain discharge hearing loss severe body ache dizziness,Ear Infection
+high fever severe headache eye pain joint pain rash weakness persistent severe,Dengue
+chest pain shortness of breath sweating nausea mild persistent,Heart Attack
+skin rash itching redness swelling loss of appetite persistent fatigue,Allergy
+burning urination pelvic pain fever nausea severe mild,Urinary Tract Infection
+bone pain fractures weakness mild persistent weakness,Osteoporosis
+fear anxiety sweating trembling loss of appetite dizziness vomiting,Anxiety Disorder
+continuous fever abdominal pain weakness fatigue persistent severe,Typhoid
+frequent urination excessive thirst weight loss sweating nausea persistent,Diabetes
+chest pain shortness of breath sweating nausea persistent severe,Heart Attack
+runny nose sneezing itchy eyes mild fatigue loss of appetite,Allergic Rhinitis
+persistent sadness loss of interest fatigue weakness persistent mild,Depression
+abdominal pain diarrhea vomiting dehydration severe chills headache,Gastroenteritis
+dry cough fever breathing difficulty dizziness mild chills,COVID-19
+ear pain discharge hearing loss sweating headache mild,Ear Infection
+vomiting abdominal cramps food poisoning sweating mild body ache,Food Poisoning
+dry cough fever breathing difficulty persistent mild fatigue,COVID-19
+weight gain fatigue cold intolerance body ache nausea dizziness,Hypothyroidism
+bone pain fractures weakness fatigue body ache chills,Osteoporosis
+yellow skin dark urine fatigue mild headache persistent,Jaundice
+continuous fever abdominal pain weakness severe fatigue vomiting,Typhoid
+yellow skin dark urine fatigue severe persistent body ache,Jaundice
+bone pain fractures weakness chills fatigue weakness,Osteoporosis
+persistent cough weight loss night sweats body ache weakness vomiting,Tuberculosis
+abdominal pain diarrhea vomiting dehydration mild severe dizziness,Gastroenteritis
+persistent sadness loss of interest fatigue chills weakness fatigue,Depression
+itching skin rash white patches body ache mild loss of appetite,Fungal Infection
+skin rash itching redness swelling mild sweating loss of appetite,Allergy
+fever with chills sweating nausea persistent weakness chills,Malaria
+chest pain shortness of breath sweating mild body ache dizziness,Heart Attack
+sore throat difficulty swallowing fever body ache dizziness mild,Tonsillitis
+joint pain stiffness swelling chills fatigue weakness,Arthritis
+weight gain fatigue cold intolerance nausea dizziness persistent,Hypothyroidism
+leg swelling pain redness fatigue headache body ache,Deep Vein Thrombosis
+fear anxiety sweating trembling chills nausea severe,Anxiety Disorder
+runny nose sneezing itchy eyes weakness loss of appetite chills,Allergic Rhinitis
+shortness of breath wheezing chest tightness loss of appetite severe sweating,Asthma
+frequent urination excessive thirst weight loss nausea dizziness loss of appetite,Diabetes
+vision loss headache nausea sweating mild weakness,Glaucoma
+yellow skin dark urine fatigue loss of appetite severe sweating,Jaundice
+frequent urination excessive thirst weight loss sweating mild severe,Diabetes
+abdominal pain diarrhea vomiting dehydration vomiting sweating dizziness,Gastroenteritis
+headache nausea sensitivity to light mild fatigue vomiting,Migraine
+headache nausea sensitivity to light body ache severe nausea,Migraine
+burning urination pelvic pain fever sweating nausea persistent,Urinary Tract Infection
+bone pain fractures weakness weakness sweating fatigue,Osteoporosis
+high fever headache body pain fatigue weakness persistent loss of appetite,Viral Fever
+runny nose sneezing itchy eyes headache fatigue mild,Allergic Rhinitis
+joint pain stiffness swelling loss of appetite fatigue mild,Arthritis
+high fever headache body pain fatigue dizziness persistent loss of appetite,Viral Fever
+persistent cough weight loss night sweats weakness nausea chills,Tuberculosis
+abdominal pain diarrhea vomiting dehydration severe nausea headache,Gastroenteritis
+bone pain fractures weakness sweating severe headache,Osteoporosis
+tremor stiffness slow movement body ache vomiting severe,Parkinson's Disease
+vision loss headache nausea loss of appetite body ache severe,Glaucoma
+chest pain shortness of breath sweating nausea fatigue sweating,Heart Attack
+memory loss confusion disorientation sweating vomiting severe,Alzheimer's Disease
+fear anxiety sweating trembling chills persistent dizziness,Anxiety Disorder
+memory loss confusion disorientation body ache severe chills,Alzheimer's Disease
+runny nose sneezing itchy eyes mild severe nausea,Allergic Rhinitis
+burning urination pelvic pain fever vomiting persistent severe,Urinary Tract Infection
+weight loss anxiety sweating palpitations nausea sweating chills,Hyperthyroidism
+weight loss anxiety sweating palpitations dizziness weakness sweating,Hyperthyroidism
+leg swelling pain redness body ache severe sweating,Deep Vein Thrombosis
+fever cough cold sore throat persistent nausea headache,Common Cold
+continuous fever abdominal pain weakness dizziness chills mild,Typhoid
+fear anxiety sweating trembling vomiting weakness persistent,Anxiety Disorder
+memory loss confusion disorientation nausea body ache loss of appetite,Alzheimer's Disease
+tremor stiffness slow movement fatigue mild sweating,Parkinson's Disease
+leg swelling pain redness mild weakness vomiting,Deep Vein Thrombosis
+persistent cough weight loss night sweats fatigue persistent mild,Tuberculosis
+yellow skin dark urine fatigue mild sweating dizziness,Jaundice
+high fever headache body pain fatigue loss of appetite vomiting chills,Viral Fever
+vision loss headache nausea chills severe mild,Glaucoma
+fear anxiety sweating trembling fatigue severe headache,Anxiety Disorder
+tremor stiffness slow movement nausea mild dizziness,Parkinson's Disease
+abdominal pain diarrhea vomiting dehydration weakness fatigue sweating,Gastroenteritis
+vomiting abdominal cramps food poisoning sweating chills fatigue,Food Poisoning
+ear pain discharge hearing loss weakness chills loss of appetite,Ear Infection
+persistent cough weight loss night sweats chills fatigue vomiting,Tuberculosis
+frequent urination excessive thirst weight loss vomiting fatigue mild,Diabetes
+leg swelling pain redness headache loss of appetite body ache,Deep Vein Thrombosis
+persistent sadness loss of interest fatigue sweating fatigue severe,Depression
+sore throat difficulty swallowing fever chills weakness persistent,Tonsillitis
+joint pain stiffness swelling dizziness chills nausea,Arthritis
+fear anxiety sweating trembling mild vomiting body ache,Anxiety Disorder
+yellow skin dark urine fatigue persistent chills weakness,Jaundice
+headache nausea sensitivity to light dizziness sweating vomiting,Migraine
+runny nose sneezing itchy eyes headache fatigue nausea,Allergic Rhinitis
+vomiting abdominal cramps food poisoning headache dizziness body ache,Food Poisoning
+chest pain shortness of breath sweating mild sweating persistent,Heart Attack
+headache nausea sensitivity to light dizziness vomiting sweating,Migraine
+tremor stiffness slow movement persistent nausea sweating,Parkinson's Disease
+fever with chills sweating nausea chills vomiting loss of appetite,Malaria
+persistent cough weight loss night sweats body ache loss of appetite sweating,Tuberculosis
+skin rash itching redness swelling severe dizziness body ache,Allergy
+high fever severe headache eye pain joint pain rash loss of appetite body ache nausea,Dengue
+abdominal pain diarrhea vomiting dehydration sweating mild vomiting,Gastroenteritis
+fear anxiety sweating trembling chills persistent headache,Anxiety Disorder
+high fever severe headache eye pain joint pain rash loss of appetite weakness chills,Dengue
+burning urination pelvic pain fever weakness mild loss of appetite,Urinary Tract Infection
+vision loss headache nausea headache loss of appetite weakness,Glaucoma
+weight gain fatigue cold intolerance loss of appetite weakness headache,Hypothyroidism
+burning urination pelvic pain fever vomiting persistent nausea,Urinary Tract Infection
+chest pain shortness of breath sweating sweating mild loss of appetite,Heart Attack
+high fever severe headache eye pain joint pain rash loss of appetite weakness dizziness,Dengue
+vomiting abdominal cramps food poisoning headache sweating fatigue,Food Poisoning
+sore throat difficulty swallowing fever nausea headache sweating,Tonsillitis
+headache nausea sensitivity to light vomiting severe loss of appetite,Migraine
+dry cough fever breathing difficulty headache mild dizziness,COVID-19
+burning urination pelvic pain fever fatigue headache sweating,Urinary Tract Infection
+yellow skin dark urine fatigue persistent weakness dizziness,Jaundice
+weight loss anxiety sweating palpitations dizziness persistent sweating,Hyperthyroidism
+bone pain fractures weakness chills severe headache,Osteoporosis
+runny nose sneezing itchy eyes weakness body ache vomiting,Allergic Rhinitis
+joint pain stiffness swelling body ache severe headache,Arthritis
+abdominal pain diarrhea vomiting dehydration body ache loss of appetite chills,Gastroenteritis
+bone pain fractures weakness weakness loss of appetite severe,Osteoporosis
+persistent cough weight loss night sweats headache severe persistent,Tuberculosis
+weight gain fatigue cold intolerance loss of appetite chills dizziness,Hypothyroidism
+ear pain discharge hearing loss persistent headache vomiting,Ear Infection
+frequent urination excessive thirst weight loss dizziness severe chills,Diabetes
+itching skin rash white patches dizziness fatigue mild,Fungal Infection
+skin rash itching redness swelling chills weakness persistent,Allergy
+tremor stiffness slow movement vomiting loss of appetite dizziness,Parkinson's Disease
+fever cough cold sore throat sweating vomiting body ache,Common Cold
+tremor stiffness slow movement vomiting dizziness loss of appetite,Parkinson's Disease
+tremor stiffness slow movement body ache weakness severe,Parkinson's Disease
+fear anxiety sweating trembling severe weakness dizziness,Anxiety Disorder
+shortness of breath wheezing chest tightness chills sweating vomiting,Asthma
+runny nose sneezing itchy eyes dizziness fatigue severe,Allergic Rhinitis
+tremor stiffness slow movement nausea persistent headache,Parkinson's Disease
+itching skin rash white patches nausea headache chills,Fungal Infection
+bone pain fractures weakness persistent severe headache,Osteoporosis
+fever with chills sweating nausea loss of appetite chills fatigue,Malaria
+frequent urination excessive thirst weight loss sweating dizziness weakness,Diabetes
+dry cough fever breathing difficulty fatigue headache weakness,COVID-19
+yellow skin dark urine fatigue mild sweating persistent,Jaundice
+dry cough fever breathing difficulty chills nausea vomiting,COVID-19
+itching skin rash white patches body ache weakness sweating,Fungal Infection
+abdominal pain diarrhea vomiting dehydration sweating dizziness severe,Gastroenteritis
+frequent urination excessive thirst weight loss sweating mild loss of appetite,Diabetes
+vision loss headache nausea loss of appetite weakness nausea,Glaucoma
+memory loss confusion disorientation fatigue weakness nausea,Alzheimer's Disease
+frequent urination excessive thirst weight loss vomiting weakness mild,Diabetes
+continuous fever abdominal pain weakness body ache weakness sweating,Typhoid
+joint pain stiffness swelling sweating mild headache,Arthritis
+joint pain stiffness swelling severe sweating persistent,Arthritis
+skin rash itching redness swelling fatigue headache weakness,Allergy
+ear pain discharge hearing loss fatigue headache mild,Ear Infection
+joint pain stiffness swelling headache loss of appetite fatigue,Arthritis
+persistent cough weight loss night sweats chills vomiting severe,Tuberculosis
+dry cough fever breathing difficulty vomiting fatigue nausea,COVID-19
+weight gain fatigue cold intolerance nausea vomiting persistent,Hypothyroidism
+weight gain fatigue cold intolerance dizziness loss of appetite mild,Hypothyroidism
+shortness of breath wheezing chest tightness fatigue loss of appetite body ache,Asthma
+yellow skin dark urine fatigue vomiting severe weakness,Jaundice
+vomiting abdominal cramps food poisoning nausea fatigue dizziness,Food Poisoning
+leg swelling pain redness mild headache chills,Deep Vein Thrombosis
+shortness of breath wheezing chest tightness loss of appetite nausea sweating,Asthma
+chest pain shortness of breath sweating nausea severe mild,Heart Attack
+joint pain stiffness swelling severe body ache sweating,Arthritis
+shortness of breath wheezing chest tightness body ache headache severe,Asthma
+high fever severe headache eye pain joint pain rash weakness loss of appetite mild,Dengue
+fever cough cold sore throat chills mild fatigue,Common Cold
+frequent urination excessive thirst weight loss dizziness weakness fatigue,Diabetes
+itching skin rash white patches loss of appetite dizziness weakness,Fungal Infection
+fever with chills sweating nausea dizziness severe chills,Malaria
+memory loss confusion disorientation body ache loss of appetite mild,Alzheimer's Disease
+burning urination pelvic pain fever severe headache vomiting,Urinary Tract Infection
+high fever headache body pain fatigue weakness vomiting fatigue,Viral Fever
+continuous fever abdominal pain weakness vomiting dizziness sweating,Typhoid
+persistent cough weight loss night sweats fatigue weakness mild,Tuberculosis
+burning urination pelvic pain fever body ache weakness headache,Urinary Tract Infection
+headache nausea sensitivity to light nausea weakness severe,Migraine
+ear pain discharge hearing loss vomiting headache nausea,Ear Infection
+vision loss headache nausea severe mild chills,Glaucoma
+yellow skin dark urine fatigue loss of appetite headache body ache,Jaundice
+leg swelling pain redness mild dizziness loss of appetite,Deep Vein Thrombosis
+fever cough cold sore throat persistent loss of appetite weakness,Common Cold
+ear pain discharge hearing loss vomiting body ache dizziness,Ear Infection
+runny nose sneezing itchy eyes chills vomiting fatigue,Allergic Rhinitis
+continuous fever abdominal pain weakness dizziness persistent weakness,Typhoid
+vision loss headache nausea body ache severe nausea,Glaucoma
+tremor stiffness slow movement vomiting nausea body ache,Parkinson's Disease
+continuous fever abdominal pain weakness chills nausea mild,Typhoid
+weight loss anxiety sweating palpitations sweating persistent mild,Hyperthyroidism
+vomiting abdominal cramps food poisoning persistent severe sweating,Food Poisoning
+vomiting abdominal cramps food poisoning vomiting nausea body ache,Food Poisoning
+weight loss anxiety sweating palpitations chills nausea sweating,Hyperthyroidism
+weight gain fatigue cold intolerance headache loss of appetite nausea,Hypothyroidism
+sore throat difficulty swallowing fever mild vomiting fatigue,Tonsillitis
+high fever headache body pain fatigue loss of appetite headache fatigue,Viral Fever
+persistent cough weight loss night sweats loss of appetite fatigue sweating,Tuberculosis
+dry cough fever breathing difficulty fatigue body ache nausea,COVID-19
+dry cough fever breathing difficulty persistent vomiting nausea,COVID-19
+shortness of breath wheezing chest tightness dizziness weakness severe,Asthma
+high fever headache body pain fatigue nausea persistent dizziness,Viral Fever
+burning urination pelvic pain fever headache weakness body ache,Urinary Tract Infection
+joint pain stiffness swelling mild dizziness severe,Arthritis
+fever cough cold sore throat nausea body ache mild,Common Cold
+high fever severe headache eye pain joint pain rash chills vomiting weakness,Dengue
+high fever headache body pain fatigue headache sweating nausea,Viral Fever
+high fever headache body pain fatigue loss of appetite fatigue chills,Viral Fever
+shortness of breath wheezing chest tightness nausea loss of appetite persistent,Asthma
+vision loss headache nausea severe chills weakness,Glaucoma
+persistent sadness loss of interest fatigue vomiting persistent sweating,Depression
+weight gain fatigue cold intolerance body ache loss of appetite chills,Hypothyroidism
+runny nose sneezing itchy eyes body ache vomiting weakness,Allergic Rhinitis
+tremor stiffness slow movement mild vomiting severe,Parkinson's Disease
+yellow skin dark urine fatigue fatigue sweating persistent,Jaundice
+fear anxiety sweating trembling loss of appetite vomiting body ache,Anxiety Disorder
+leg swelling pain redness body ache headache vomiting,Deep Vein Thrombosis
+joint pain stiffness swelling vomiting headache loss of appetite,Arthritis
+shortness of breath wheezing chest tightness mild body ache sweating,Asthma
+yellow skin dark urine fatigue loss of appetite persistent severe,Jaundice
+memory loss confusion disorientation weakness chills vomiting,Alzheimer's Disease
+sore throat difficulty swallowing fever chills vomiting sweating,Tonsillitis
+itching skin rash white patches sweating persistent body ache,Fungal Infection
+abdominal pain diarrhea vomiting dehydration loss of appetite body ache vomiting,Gastroenteritis
+itching skin rash white patches severe weakness body ache,Fungal Infection
+sore throat difficulty swallowing fever body ache headache sweating,Tonsillitis
+yellow skin dark urine fatigue chills severe mild,Jaundice
+abdominal pain diarrhea vomiting dehydration mild vomiting sweating,Gastroenteritis
+yellow skin dark urine fatigue loss of appetite weakness fatigue,Jaundice
+high fever headache body pain fatigue chills sweating vomiting,Viral Fever
+memory loss confusion disorientation headache nausea weakness,Alzheimer's Disease
+ear pain discharge hearing loss loss of appetite dizziness headache,Ear Infection
+abdominal pain diarrhea vomiting dehydration body ache fatigue headache,Gastroenteritis
+sore throat difficulty swallowing fever fatigue mild loss of appetite,Tonsillitis
+bone pain fractures weakness weakness body ache persistent,Osteoporosis
+persistent cough weight loss night sweats dizziness fatigue body ache,Tuberculosis
+memory loss confusion disorientation nausea weakness sweating,Alzheimer's Disease
+skin rash itching redness swelling dizziness chills severe,Allergy
+ear pain discharge hearing loss severe vomiting dizziness,Ear Infection
+fever cough cold sore throat severe chills weakness,Common Cold
+weight loss anxiety sweating palpitations nausea sweating persistent,Hyperthyroidism
+joint pain stiffness swelling body ache loss of appetite nausea,Arthritis
+runny nose sneezing itchy eyes fatigue severe headache,Allergic Rhinitis
+fear anxiety sweating trembling weakness headache nausea,Anxiety Disorder
+tremor stiffness slow movement weakness loss of appetite body ache,Parkinson's Disease
+memory loss confusion disorientation fatigue sweating body ache,Alzheimer's Disease
+fever cough cold sore throat persistent chills fatigue,Common Cold
+persistent sadness loss of interest fatigue fatigue loss of appetite headache,Depression
+yellow skin dark urine fatigue mild body ache dizziness,Jaundice
+tremor stiffness slow movement fatigue severe vomiting,Parkinson's Disease
+persistent sadness loss of interest fatigue mild vomiting nausea,Depression
+itching skin rash white patches severe mild sweating,Fungal Infection
+high fever severe headache eye pain joint pain rash vomiting dizziness severe,Dengue
+headache nausea sensitivity to light weakness vomiting sweating,Migraine
+skin rash itching redness swelling mild fatigue weakness,Allergy
+vomiting abdominal cramps food poisoning body ache chills fatigue,Food Poisoning
+skin rash itching redness swelling sweating vomiting nausea,Allergy
+memory loss confusion disorientation sweating fatigue headache,Alzheimer's Disease
+headache nausea sensitivity to light severe vomiting weakness,Migraine
+memory loss confusion disorientation sweating severe persistent,Alzheimer's Disease
+fever cough cold sore throat loss of appetite fatigue nausea,Common Cold
+ear pain discharge hearing loss weakness headache mild,Ear Infection
+joint pain stiffness swelling body ache vomiting sweating,Arthritis
+persistent cough weight loss night sweats dizziness weakness sweating,Tuberculosis
+ear pain discharge hearing loss chills fatigue dizziness,Ear Infection
+dry cough fever breathing difficulty headache dizziness vomiting,COVID-19
+leg swelling pain redness body ache persistent vomiting,Deep Vein Thrombosis
+vomiting abdominal cramps food poisoning weakness loss of appetite dizziness,Food Poisoning
+itching skin rash white patches chills persistent severe,Fungal Infection
+headache nausea sensitivity to light sweating fatigue nausea,Migraine
+skin rash itching redness swelling persistent sweating vomiting,Allergy
+fear anxiety sweating trembling body ache loss of appetite chills,Anxiety Disorder
+vision loss headache nausea severe sweating chills,Glaucoma
+fever with chills sweating nausea chills nausea severe,Malaria
+chest pain shortness of breath sweating severe nausea mild,Heart Attack
+high fever severe headache eye pain joint pain rash vomiting weakness mild,Dengue
+runny nose sneezing itchy eyes nausea dizziness loss of appetite,Allergic Rhinitis
+runny nose sneezing itchy eyes loss of appetite severe weakness,Allergic Rhinitis
+weight gain fatigue cold intolerance vomiting nausea weakness,Hypothyroidism
+abdominal pain diarrhea vomiting dehydration vomiting fatigue sweating,Gastroenteritis
+chest pain shortness of breath sweating severe persistent headache,Heart Attack
+joint pain stiffness swelling nausea headache loss of appetite,Arthritis
+high fever severe headache eye pain joint pain rash weakness headache persistent,Dengue
+fever with chills sweating nausea headache sweating chills,Malaria
+high fever headache body pain fatigue vomiting loss of appetite headache,Viral Fever
+yellow skin dark urine fatigue sweating mild dizziness,Jaundice
+abdominal pain diarrhea vomiting dehydration sweating mild chills,Gastroenteritis
+runny nose sneezing itchy eyes sweating severe nausea,Allergic Rhinitis
+itching skin rash white patches chills weakness severe,Fungal Infection
+shortness of breath wheezing chest tightness loss of appetite body ache fatigue,Asthma
+chest pain shortness of breath sweating sweating body ache fatigue,Heart Attack
+frequent urination excessive thirst weight loss vomiting severe body ache,Diabetes
+joint pain stiffness swelling nausea headache vomiting,Arthritis
+skin rash itching redness swelling dizziness weakness sweating,Allergy
+high fever severe headache eye pain joint pain rash mild severe chills,Dengue
+headache nausea sensitivity to light loss of appetite dizziness chills,Migraine
+weight gain fatigue cold intolerance body ache headache fatigue,Hypothyroidism
+ear pain discharge hearing loss dizziness body ache loss of appetite,Ear Infection
+shortness of breath wheezing chest tightness nausea headache dizziness,Asthma
+vomiting abdominal cramps food poisoning chills headache persistent,Food Poisoning
+runny nose sneezing itchy eyes severe weakness sweating,Allergic Rhinitis
+joint pain stiffness swelling vomiting chills persistent,Arthritis
+vision loss headache nausea sweating vomiting loss of appetite,Glaucoma
+persistent cough weight loss night sweats body ache sweating severe,Tuberculosis
+ear pain discharge hearing loss mild headache sweating,Ear Infection
+memory loss confusion disorientation weakness body ache chills,Alzheimer's Disease
+persistent cough weight loss night sweats fatigue weakness severe,Tuberculosis
+weight loss anxiety sweating palpitations headache loss of appetite chills,Hyperthyroidism
+fever cough cold sore throat nausea vomiting persistent,Common Cold
+persistent sadness loss of interest fatigue body ache weakness chills,Depression
+bone pain fractures weakness persistent severe chills,Osteoporosis
+weight gain fatigue cold intolerance nausea sweating weakness,Hypothyroidism
+shortness of breath wheezing chest tightness chills severe mild,Asthma
+shortness of breath wheezing chest tightness vomiting persistent loss of appetite,Asthma
+continuous fever abdominal pain weakness loss of appetite persistent severe,Typhoid
+runny nose sneezing itchy eyes severe fatigue body ache,Allergic Rhinitis
+persistent cough weight loss night sweats body ache persistent dizziness,Tuberculosis
+dry cough fever breathing difficulty body ache persistent mild,COVID-19
+itching skin rash white patches mild chills sweating,Fungal Infection
+chest pain shortness of breath sweating body ache vomiting weakness,Heart Attack
+headache nausea sensitivity to light loss of appetite chills vomiting,Migraine
+persistent cough weight loss night sweats mild chills loss of appetite,Tuberculosis
+fear anxiety sweating trembling body ache dizziness nausea,Anxiety Disorder
+high fever headache body pain fatigue loss of appetite weakness severe,Viral Fever
+abdominal pain diarrhea vomiting dehydration body ache vomiting severe,Gastroenteritis
+skin rash itching redness swelling dizziness weakness loss of appetite,Allergy
+high fever headache body pain fatigue mild headache nausea,Viral Fever
+joint pain stiffness swelling headache severe persistent,Arthritis
+joint pain stiffness swelling headache weakness dizziness,Arthritis
+bone pain fractures weakness body ache persistent nausea,Osteoporosis
+itching skin rash white patches vomiting mild headache,Fungal Infection
+tremor stiffness slow movement persistent headache weakness,Parkinson's Disease
+weight loss anxiety sweating palpitations headache weakness severe,Hyperthyroidism
+vision loss headache nausea weakness nausea persistent,Glaucoma
+chest pain shortness of breath sweating sweating loss of appetite vomiting,Heart Attack
+yellow skin dark urine fatigue sweating loss of appetite dizziness,Jaundice
+dry cough fever breathing difficulty loss of appetite dizziness mild,COVID-19
+persistent sadness loss of interest fatigue fatigue sweating nausea,Depression
+shortness of breath wheezing chest tightness persistent severe nausea,Asthma
+dry cough fever breathing difficulty headache mild body ache,COVID-19
+tremor stiffness slow movement sweating mild body ache,Parkinson's Disease
+vision loss headache nausea loss of appetite vomiting dizziness,Glaucoma
+runny nose sneezing itchy eyes chills persistent body ache,Allergic Rhinitis
+sore throat difficulty swallowing fever fatigue weakness mild,Tonsillitis
+itching skin rash white patches loss of appetite dizziness body ache,Fungal Infection
+persistent cough weight loss night sweats loss of appetite severe body ache,Tuberculosis
+continuous fever abdominal pain weakness dizziness body ache loss of appetite,Typhoid
+yellow skin dark urine fatigue persistent loss of appetite nausea,Jaundice
+burning urination pelvic pain fever persistent body ache chills,Urinary Tract Infection
+itching skin rash white patches body ache persistent mild,Fungal Infection
+vomiting abdominal cramps food poisoning loss of appetite dizziness sweating,Food Poisoning
+leg swelling pain redness body ache chills severe,Deep Vein Thrombosis
+yellow skin dark urine fatigue chills headache loss of appetite,Jaundice
+vomiting abdominal cramps food poisoning severe weakness vomiting,Food Poisoning
+headache nausea sensitivity to light fatigue body ache weakness,Migraine
+skin rash itching redness swelling body ache chills dizziness,Allergy
+itching skin rash white patches dizziness body ache vomiting,Fungal Infection
+sore throat difficulty swallowing fever headache chills nausea,Tonsillitis
+frequent urination excessive thirst weight loss mild dizziness persistent,Diabetes
+itching skin rash white patches sweating nausea fatigue,Fungal Infection
+memory loss confusion disorientation vomiting persistent dizziness,Alzheimer's Disease
+frequent urination excessive thirst weight loss mild dizziness nausea,Diabetes
+fear anxiety sweating trembling chills dizziness nausea,Anxiety Disorder
+memory loss confusion disorientation severe mild fatigue,Alzheimer's Disease
+continuous fever abdominal pain weakness nausea persistent vomiting,Typhoid
+runny nose sneezing itchy eyes persistent weakness severe,Allergic Rhinitis
+persistent sadness loss of interest fatigue sweating fatigue mild,Depression
+abdominal pain diarrhea vomiting dehydration nausea fatigue weakness,Gastroenteritis
+leg swelling pain redness headache dizziness weakness,Deep Vein Thrombosis
+runny nose sneezing itchy eyes body ache nausea fatigue,Allergic Rhinitis
+chest pain shortness of breath sweating dizziness chills fatigue,Heart Attack
+joint pain stiffness swelling mild vomiting persistent,Arthritis
+chest pain shortness of breath sweating nausea vomiting body ache,Heart Attack
+runny nose sneezing itchy eyes fatigue loss of appetite body ache,Allergic Rhinitis
+continuous fever abdominal pain weakness loss of appetite weakness sweating,Typhoid
+shortness of breath wheezing chest tightness loss of appetite headache dizziness,Asthma
+vomiting abdominal cramps food poisoning chills weakness sweating,Food Poisoning
+bone pain fractures weakness weakness severe mild,Osteoporosis
+weight loss anxiety sweating palpitations body ache loss of appetite persistent,Hyperthyroidism
+skin rash itching redness swelling severe headache body ache,Allergy
+high fever headache body pain fatigue chills persistent mild,Viral Fever
+burning urination pelvic pain fever loss of appetite vomiting sweating,Urinary Tract Infection
+abdominal pain diarrhea vomiting dehydration loss of appetite sweating chills,Gastroenteritis
+dry cough fever breathing difficulty sweating dizziness persistent,COVID-19
+vision loss headache nausea headache weakness sweating,Glaucoma
+high fever headache body pain fatigue chills loss of appetite mild,Viral Fever
+frequent urination excessive thirst weight loss mild body ache chills,Diabetes
+shortness of breath wheezing chest tightness loss of appetite headache nausea,Asthma
+fever with chills sweating nausea vomiting nausea chills,Malaria
+weight loss anxiety sweating palpitations sweating headache fatigue,Hyperthyroidism
+fear anxiety sweating trembling persistent vomiting loss of appetite,Anxiety Disorder
+high fever severe headache eye pain joint pain rash mild chills sweating,Dengue
+continuous fever abdominal pain weakness nausea body ache vomiting,Typhoid
+skin rash itching redness swelling nausea persistent sweating,Allergy
+weight loss anxiety sweating palpitations body ache nausea dizziness,Hyperthyroidism
+joint pain stiffness swelling loss of appetite chills nausea,Arthritis
+skin rash itching redness swelling body ache headache sweating,Allergy
+skin rash itching redness swelling loss of appetite mild persistent,Allergy
+leg swelling pain redness vomiting headache chills,Deep Vein Thrombosis
+memory loss confusion disorientation sweating nausea body ache,Alzheimer's Disease
+persistent sadness loss of interest fatigue weakness fatigue nausea,Depression
+sore throat difficulty swallowing fever mild dizziness weakness,Tonsillitis
+fever with chills sweating nausea chills dizziness fatigue,Malaria
+persistent sadness loss of interest fatigue loss of appetite severe body ache,Depression
+bone pain fractures weakness weakness loss of appetite body ache,Osteoporosis
+leg swelling pain redness dizziness mild fatigue,Deep Vein Thrombosis
+joint pain stiffness swelling weakness vomiting nausea,Arthritis
+dry cough fever breathing difficulty body ache persistent chills,COVID-19
+weight loss anxiety sweating palpitations vomiting mild headache,Hyperthyroidism
+tremor stiffness slow movement fatigue weakness severe,Parkinson's Disease
+vision loss headache nausea loss of appetite severe fatigue,Glaucoma
+dry cough fever breathing difficulty loss of appetite fatigue vomiting,COVID-19
+abdominal pain diarrhea vomiting dehydration sweating vomiting body ache,Gastroenteritis
+leg swelling pain redness mild chills loss of appetite,Deep Vein Thrombosis
+persistent cough weight loss night sweats body ache loss of appetite weakness,Tuberculosis
+sore throat difficulty swallowing fever fatigue loss of appetite dizziness,Tonsillitis
+frequent urination excessive thirst weight loss severe chills nausea,Diabetes
+fever with chills sweating nausea persistent severe fatigue,Malaria
+chest pain shortness of breath sweating vomiting dizziness sweating,Heart Attack
+sore throat difficulty swallowing fever severe fatigue vomiting,Tonsillitis
+shortness of breath wheezing chest tightness mild sweating fatigue,Asthma
+persistent cough weight loss night sweats persistent weakness nausea,Tuberculosis
+fever cough cold sore throat chills persistent fatigue,Common Cold
+burning urination pelvic pain fever sweating severe headache,Urinary Tract Infection
+tremor stiffness slow movement severe mild fatigue,Parkinson's Disease
+tremor stiffness slow movement sweating weakness mild,Parkinson's Disease
+sore throat difficulty swallowing fever sweating headache vomiting,Tonsillitis
+skin rash itching redness swelling loss of appetite fatigue chills,Allergy
+memory loss confusion disorientation body ache dizziness vomiting,Alzheimer's Disease
+sore throat difficulty swallowing fever nausea dizziness chills,Tonsillitis
+abdominal pain diarrhea vomiting dehydration severe mild nausea,Gastroenteritis
+memory loss confusion disorientation sweating nausea vomiting,Alzheimer's Disease
+memory loss confusion disorientation nausea severe persistent,Alzheimer's Disease
+abdominal pain diarrhea vomiting dehydration sweating loss of appetite dizziness,Gastroenteritis
+fever cough cold sore throat severe mild sweating,Common Cold
+joint pain stiffness swelling body ache mild fatigue,Arthritis
+ear pain discharge hearing loss fatigue nausea loss of appetite,Ear Infection
+burning urination pelvic pain fever headache dizziness severe,Urinary Tract Infection
+bone pain fractures weakness vomiting dizziness loss of appetite,Osteoporosis
+weight gain fatigue cold intolerance fatigue persistent body ache,Hypothyroidism
+burning urination pelvic pain fever nausea sweating vomiting,Urinary Tract Infection
+fever cough cold sore throat loss of appetite sweating body ache,Common Cold
+persistent sadness loss of interest fatigue nausea chills loss of appetite,Depression
+sore throat difficulty swallowing fever vomiting body ache loss of appetite,Tonsillitis
+chest pain shortness of breath sweating loss of appetite persistent sweating,Heart Attack
+sore throat difficulty swallowing fever mild loss of appetite fatigue,Tonsillitis
+memory loss confusion disorientation mild headache loss of appetite,Alzheimer's Disease
+dry cough fever breathing difficulty weakness headache nausea,COVID-19
+leg swelling pain redness fatigue nausea headache,Deep Vein Thrombosis
+persistent sadness loss of interest fatigue loss of appetite persistent vomiting,Depression
+itching skin rash white patches fatigue headache loss of appetite,Fungal Infection
+sore throat difficulty swallowing fever mild sweating weakness,Tonsillitis
+weight loss anxiety sweating palpitations persistent dizziness severe,Hyperthyroidism
+fever with chills sweating nausea weakness severe loss of appetite,Malaria
+persistent sadness loss of interest fatigue loss of appetite mild fatigue,Depression
+shortness of breath wheezing chest tightness severe mild fatigue,Asthma
+ear pain discharge hearing loss mild sweating loss of appetite,Ear Infection
+dry cough fever breathing difficulty sweating loss of appetite persistent,COVID-19
+high fever severe headache eye pain joint pain rash vomiting body ache dizziness,Dengue
+bone pain fractures weakness weakness mild chills,Osteoporosis
+yellow skin dark urine fatigue sweating nausea chills,Jaundice
+persistent sadness loss of interest fatigue body ache weakness headache,Depression
+yellow skin dark urine fatigue nausea severe headache,Jaundice
+persistent sadness loss of interest fatigue body ache nausea severe,Depression
+memory loss confusion disorientation severe weakness fatigue,Alzheimer's Disease
+weight gain fatigue cold intolerance chills vomiting headache,Hypothyroidism
+headache nausea sensitivity to light body ache persistent weakness,Migraine
+abdominal pain diarrhea vomiting dehydration vomiting mild loss of appetite,Gastroenteritis
+bone pain fractures weakness vomiting weakness severe,Osteoporosis
+dry cough fever breathing difficulty dizziness vomiting chills,COVID-19
+chest pain shortness of breath sweating severe headache nausea,Heart Attack
+yellow skin dark urine fatigue dizziness weakness persistent,Jaundice
+fever cough cold sore throat persistent headache weakness,Common Cold
+runny nose sneezing itchy eyes nausea dizziness sweating,Allergic Rhinitis
+weight loss anxiety sweating palpitations fatigue persistent body ache,Hyperthyroidism
+fever cough cold sore throat headache sweating fatigue,Common Cold
+abdominal pain diarrhea vomiting dehydration headache chills fatigue,Gastroenteritis
+fever with chills sweating nausea body ache weakness dizziness,Malaria
+burning urination pelvic pain fever body ache fatigue severe,Urinary Tract Infection
+fear anxiety sweating trembling severe loss of appetite vomiting,Anxiety Disorder
+vision loss headache nausea persistent fatigue chills,Glaucoma
+vision loss headache nausea severe mild persistent,Glaucoma
+headache nausea sensitivity to light vomiting body ache dizziness,Migraine
+bone pain fractures weakness chills loss of appetite sweating,Osteoporosis
+vision loss headache nausea vomiting weakness fatigue,Glaucoma
+yellow skin dark urine fatigue headache dizziness body ache,Jaundice
+frequent urination excessive thirst weight loss persistent dizziness chills,Diabetes
+leg swelling pain redness mild body ache sweating,Deep Vein Thrombosis
+shortness of breath wheezing chest tightness mild weakness persistent,Asthma
+headache nausea sensitivity to light headache chills dizziness,Migraine
+memory loss confusion disorientation loss of appetite nausea vomiting,Alzheimer's Disease
+persistent sadness loss of interest fatigue loss of appetite weakness vomiting,Depression
+abdominal pain diarrhea vomiting dehydration mild body ache dizziness,Gastroenteritis
+skin rash itching redness swelling sweating chills nausea,Allergy
+bone pain fractures weakness sweating body ache nausea,Osteoporosis
+high fever severe headache eye pain joint pain rash body ache sweating severe,Dengue
+weight loss anxiety sweating palpitations chills loss of appetite nausea,Hyperthyroidism
+joint pain stiffness swelling mild loss of appetite dizziness,Arthritis
+chest pain shortness of breath sweating headache nausea vomiting,Heart Attack
+high fever headache body pain fatigue fatigue mild body ache,Viral Fever
+fever with chills sweating nausea body ache sweating weakness,Malaria
+persistent cough weight loss night sweats severe vomiting sweating,Tuberculosis
+bone pain fractures weakness persistent severe body ache,Osteoporosis
+burning urination pelvic pain fever severe nausea loss of appetite,Urinary Tract Infection
+persistent sadness loss of interest fatigue weakness mild dizziness,Depression
+ear pain discharge hearing loss sweating severe nausea,Ear Infection
+frequent urination excessive thirst weight loss headache vomiting body ache,Diabetes
+persistent cough weight loss night sweats loss of appetite dizziness nausea,Tuberculosis
+shortness of breath wheezing chest tightness weakness mild vomiting,Asthma
+leg swelling pain redness body ache dizziness mild,Deep Vein Thrombosis
+frequent urination excessive thirst weight loss persistent headache body ache,Diabetes
+burning urination pelvic pain fever nausea body ache weakness,Urinary Tract Infection
+vision loss headache nausea persistent dizziness sweating,Glaucoma
+persistent cough weight loss night sweats fatigue mild headache,Tuberculosis
+dry cough fever breathing difficulty severe headache body ache,COVID-19
+vomiting abdominal cramps food poisoning loss of appetite vomiting persistent,Food Poisoning
+persistent cough weight loss night sweats loss of appetite fatigue sweating,Tuberculosis
+chest pain shortness of breath sweating fatigue body ache vomiting,Heart Attack
+weight loss anxiety sweating palpitations severe headache weakness,Hyperthyroidism
+tremor stiffness slow movement dizziness mild persistent,Parkinson's Disease
+leg swelling pain redness severe dizziness chills,Deep Vein Thrombosis
+bone pain fractures weakness chills mild body ache,Osteoporosis
+fear anxiety sweating trembling fatigue mild persistent,Anxiety Disorder
+fever cough cold sore throat nausea fatigue loss of appetite,Common Cold
+bone pain fractures weakness loss of appetite vomiting headache,Osteoporosis
+vomiting abdominal cramps food poisoning chills body ache severe,Food Poisoning
+burning urination pelvic pain fever loss of appetite mild sweating,Urinary Tract Infection
+abdominal pain diarrhea vomiting dehydration weakness severe headache,Gastroenteritis
+yellow skin dark urine fatigue body ache chills persistent,Jaundice
+weight loss anxiety sweating palpitations body ache mild loss of appetite,Hyperthyroidism
+joint pain stiffness swelling headache sweating nausea,Arthritis
+leg swelling pain redness persistent sweating nausea,Deep Vein Thrombosis
+fear anxiety sweating trembling fatigue body ache severe,Anxiety Disorder
+yellow skin dark urine fatigue dizziness weakness sweating,Jaundice
+fever cough cold sore throat loss of appetite chills sweating,Common Cold
+weight gain fatigue cold intolerance vomiting sweating chills,Hypothyroidism
+shortness of breath wheezing chest tightness dizziness mild weakness,Asthma
+frequent urination excessive thirst weight loss sweating nausea mild,Diabetes
+burning urination pelvic pain fever severe weakness vomiting,Urinary Tract Infection
+bone pain fractures weakness mild chills severe,Osteoporosis
+vision loss headache nausea weakness dizziness chills,Glaucoma
+runny nose sneezing itchy eyes vomiting dizziness chills,Allergic Rhinitis
+shortness of breath wheezing chest tightness loss of appetite mild fatigue,Asthma
+vision loss headache nausea loss of appetite fatigue body ache,Glaucoma
+burning urination pelvic pain fever body ache dizziness sweating,Urinary Tract Infection
+memory loss confusion disorientation mild vomiting fatigue,Alzheimer's Disease
+itching skin rash white patches body ache dizziness headache,Fungal Infection
+weight loss anxiety sweating palpitations mild nausea sweating,Hyperthyroidism
+persistent cough weight loss night sweats chills weakness vomiting,Tuberculosis
+runny nose sneezing itchy eyes body ache sweating nausea,Allergic Rhinitis
+runny nose sneezing itchy eyes fatigue persistent body ache,Allergic Rhinitis
+dry cough fever breathing difficulty mild dizziness chills,COVID-19
+memory loss confusion disorientation weakness body ache mild,Alzheimer's Disease
+burning urination pelvic pain fever loss of appetite dizziness mild,Urinary Tract Infection
+skin rash itching redness swelling nausea fatigue vomiting,Allergy
+runny nose sneezing itchy eyes dizziness headache nausea,Allergic Rhinitis
+persistent sadness loss of interest fatigue body ache vomiting sweating,Depression
+burning urination pelvic pain fever body ache vomiting persistent,Urinary Tract Infection
+skin rash itching redness swelling body ache persistent mild,Allergy
+ear pain discharge hearing loss dizziness weakness severe,Ear Infection
+leg swelling pain redness loss of appetite vomiting fatigue,Deep Vein Thrombosis
+continuous fever abdominal pain weakness severe weakness headache,Typhoid
+persistent cough weight loss night sweats headache persistent chills,Tuberculosis
+itching skin rash white patches fatigue persistent chills,Fungal Infection
+shortness of breath wheezing chest tightness chills sweating nausea,Asthma
+burning urination pelvic pain fever mild chills weakness,Urinary Tract Infection
+frequent urination excessive thirst weight loss headache vomiting nausea,Diabetes
+burning urination pelvic pain fever headache dizziness loss of appetite,Urinary Tract Infection
+high fever severe headache eye pain joint pain rash loss of appetite persistent severe,Dengue
+fever cough cold sore throat loss of appetite vomiting weakness,Common Cold
+memory loss confusion disorientation persistent body ache weakness,Alzheimer's Disease
+bone pain fractures weakness headache body ache nausea,Osteoporosis
+vision loss headache nausea weakness chills body ache,Glaucoma
+persistent sadness loss of interest fatigue persistent dizziness mild,Depression
+sore throat difficulty swallowing fever mild sweating chills,Tonsillitis
+burning urination pelvic pain fever fatigue severe vomiting,Urinary Tract Infection
+dry cough fever breathing difficulty headache body ache chills,COVID-19
+continuous fever abdominal pain weakness sweating persistent dizziness,Typhoid
+headache nausea sensitivity to light chills sweating body ache,Migraine
+persistent cough weight loss night sweats vomiting loss of appetite sweating,Tuberculosis
+shortness of breath wheezing chest tightness chills vomiting sweating,Asthma
+persistent cough weight loss night sweats sweating severe loss of appetite,Tuberculosis
+continuous fever abdominal pain weakness body ache vomiting persistent,Typhoid
+sore throat difficulty swallowing fever sweating chills body ache,Tonsillitis
+fever with chills sweating nausea headache chills weakness,Malaria
+burning urination pelvic pain fever vomiting loss of appetite fatigue,Urinary Tract Infection
+headache nausea sensitivity to light headache dizziness chills,Migraine
+memory loss confusion disorientation persistent vomiting body ache,Alzheimer's Disease
+dry cough fever breathing difficulty chills severe fatigue,COVID-19
+high fever severe headache eye pain joint pain rash nausea mild persistent,Dengue
+abdominal pain diarrhea vomiting dehydration persistent nausea sweating,Gastroenteritis
+tremor stiffness slow movement loss of appetite fatigue mild,Parkinson's Disease
+weight gain fatigue cold intolerance dizziness weakness persistent,Hypothyroidism
+ear pain discharge hearing loss chills nausea body ache,Ear Infection
+shortness of breath wheezing chest tightness chills body ache weakness,Asthma
+skin rash itching redness swelling nausea persistent headache,Allergy
+high fever severe headache eye pain joint pain rash severe vomiting chills,Dengue
+vision loss headache nausea mild vomiting weakness,Glaucoma
+burning urination pelvic pain fever body ache severe dizziness,Urinary Tract Infection
+frequent urination excessive thirst weight loss vomiting chills severe,Diabetes
+leg swelling pain redness body ache dizziness nausea,Deep Vein Thrombosis
+weight loss anxiety sweating palpitations body ache dizziness mild,Hyperthyroidism
+skin rash itching redness swelling sweating dizziness mild,Allergy
+dry cough fever breathing difficulty persistent chills fatigue,COVID-19
+bone pain fractures weakness loss of appetite chills mild,Osteoporosis
+sore throat difficulty swallowing fever severe vomiting fatigue,Tonsillitis
+joint pain stiffness swelling loss of appetite vomiting headache,Arthritis
+skin rash itching redness swelling headache weakness severe,Allergy
+yellow skin dark urine fatigue severe nausea vomiting,Jaundice
+vomiting abdominal cramps food poisoning body ache dizziness severe,Food Poisoning
+headache nausea sensitivity to light persistent loss of appetite headache,Migraine
+fever with chills sweating nausea nausea mild chills,Malaria
+tremor stiffness slow movement headache weakness loss of appetite,Parkinson's Disease
+high fever headache body pain fatigue fatigue vomiting severe,Viral Fever
+vomiting abdominal cramps food poisoning loss of appetite headache nausea,Food Poisoning
+high fever severe headache eye pain joint pain rash mild weakness dizziness,Dengue
+skin rash itching redness swelling mild chills body ache,Allergy
+fever with chills sweating nausea severe vomiting persistent,Malaria
+sore throat difficulty swallowing fever mild fatigue chills,Tonsillitis
+skin rash itching redness swelling mild chills persistent,Allergy
+high fever headache body pain fatigue headache mild nausea,Viral Fever
+tremor stiffness slow movement sweating vomiting chills,Parkinson's Disease
+weight gain fatigue cold intolerance sweating mild headache,Hypothyroidism
+ear pain discharge hearing loss persistent sweating severe,Ear Infection
+chest pain shortness of breath sweating dizziness sweating loss of appetite,Heart Attack
+fever with chills sweating nausea dizziness loss of appetite weakness,Malaria
+leg swelling pain redness fatigue sweating headache,Deep Vein Thrombosis
+weight gain fatigue cold intolerance sweating mild dizziness,Hypothyroidism
+shortness of breath wheezing chest tightness severe body ache mild,Asthma
+abdominal pain diarrhea vomiting dehydration vomiting loss of appetite persistent,Gastroenteritis
+ear pain discharge hearing loss mild vomiting sweating,Ear Infection
+yellow skin dark urine fatigue headache loss of appetite dizziness,Jaundice
+bone pain fractures weakness sweating mild body ache,Osteoporosis
+ear pain discharge hearing loss dizziness sweating persistent,Ear Infection
+vomiting abdominal cramps food poisoning dizziness mild nausea,Food Poisoning
+burning urination pelvic pain fever mild loss of appetite nausea,Urinary Tract Infection
+bone pain fractures weakness weakness vomiting mild,Osteoporosis
+chest pain shortness of breath sweating loss of appetite headache chills,Heart Attack
+frequent urination excessive thirst weight loss sweating body ache loss of appetite,Diabetes
+ear pain discharge hearing loss body ache fatigue vomiting,Ear Infection
+weight gain fatigue cold intolerance body ache dizziness nausea,Hypothyroidism
+sore throat difficulty swallowing fever dizziness severe nausea,Tonsillitis
+fever with chills sweating nausea headache dizziness persistent,Malaria
+fever cough cold sore throat headache chills nausea,Common Cold
+fear anxiety sweating trembling fatigue chills weakness,Anxiety Disorder
+yellow skin dark urine fatigue persistent vomiting chills,Jaundice
+burning urination pelvic pain fever sweating weakness loss of appetite,Urinary Tract Infection
+burning urination pelvic pain fever loss of appetite vomiting weakness,Urinary Tract Infection
+weight loss anxiety sweating palpitations weakness persistent sweating,Hyperthyroidism
+sore throat difficulty swallowing fever weakness loss of appetite chills,Tonsillitis
+shortness of breath wheezing chest tightness sweating dizziness mild,Asthma
+skin rash itching redness swelling persistent sweating chills,Allergy
+high fever severe headache eye pain joint pain rash vomiting loss of appetite sweating,Dengue
+frequent urination excessive thirst weight loss mild vomiting severe,Diabetes
+vomiting abdominal cramps food poisoning persistent vomiting loss of appetite,Food Poisoning
+vomiting abdominal cramps food poisoning fatigue loss of appetite sweating,Food Poisoning
+vision loss headache nausea dizziness fatigue nausea,Glaucoma
+chest pain shortness of breath sweating dizziness vomiting persistent,Heart Attack
+bone pain fractures weakness severe weakness vomiting,Osteoporosis
+sore throat difficulty swallowing fever chills fatigue nausea,Tonsillitis
+fever with chills sweating nausea weakness sweating fatigue,Malaria
+weight loss anxiety sweating palpitations sweating body ache headache,Hyperthyroidism
+memory loss confusion disorientation loss of appetite dizziness weakness,Alzheimer's Disease
+fear anxiety sweating trembling severe mild weakness,Anxiety Disorder
+burning urination pelvic pain fever nausea mild loss of appetite,Urinary Tract Infection
+itching skin rash white patches weakness body ache dizziness,Fungal Infection
+persistent cough weight loss night sweats sweating severe fatigue,Tuberculosis
+ear pain discharge hearing loss weakness severe loss of appetite,Ear Infection
+weight gain fatigue cold intolerance fatigue severe weakness,Hypothyroidism
+shortness of breath wheezing chest tightness dizziness sweating vomiting,Asthma
+headache nausea sensitivity to light mild dizziness persistent,Migraine
+bone pain fractures weakness sweating loss of appetite body ache,Osteoporosis
+weight loss anxiety sweating palpitations mild vomiting severe,Hyperthyroidism
+itching skin rash white patches fatigue headache persistent,Fungal Infection
+fever with chills sweating nausea vomiting persistent body ache,Malaria
+vomiting abdominal cramps food poisoning weakness chills headache,Food Poisoning
+weight gain fatigue cold intolerance dizziness vomiting mild,Hypothyroidism
+ear pain discharge hearing loss persistent severe chills,Ear Infection
+fear anxiety sweating trembling loss of appetite severe vomiting,Anxiety Disorder
+tremor stiffness slow movement severe fatigue persistent,Parkinson's Disease
+persistent cough weight loss night sweats headache chills fatigue,Tuberculosis
+chest pain shortness of breath sweating vomiting dizziness severe,Heart Attack
+high fever headache body pain fatigue headache fatigue loss of appetite,Viral Fever
+bone pain fractures weakness loss of appetite severe nausea,Osteoporosis
+high fever headache body pain fatigue dizziness fatigue persistent,Viral Fever
+continuous fever abdominal pain weakness vomiting persistent severe,Typhoid
+fever with chills sweating nausea loss of appetite nausea weakness,Malaria
+continuous fever abdominal pain weakness body ache headache sweating,Typhoid
+fear anxiety sweating trembling vomiting mild weakness,Anxiety Disorder
+persistent sadness loss of interest fatigue persistent headache fatigue,Depression
+sore throat difficulty swallowing fever loss of appetite headache sweating,Tonsillitis
+leg swelling pain redness vomiting severe loss of appetite,Deep Vein Thrombosis
+dry cough fever breathing difficulty mild persistent headache,COVID-19
+leg swelling pain redness body ache fatigue severe,Deep Vein Thrombosis
+high fever severe headache eye pain joint pain rash mild body ache vomiting,Dengue
+itching skin rash white patches sweating headache nausea,Fungal Infection
+joint pain stiffness swelling dizziness nausea weakness,Arthritis
+yellow skin dark urine fatigue body ache mild sweating,Jaundice
+persistent sadness loss of interest fatigue mild persistent fatigue,Depression
+continuous fever abdominal pain weakness mild persistent chills,Typhoid
+continuous fever abdominal pain weakness loss of appetite severe headache,Typhoid
+memory loss confusion disorientation fatigue persistent vomiting,Alzheimer's Disease
+abdominal pain diarrhea vomiting dehydration vomiting sweating loss of appetite,Gastroenteritis
+ear pain discharge hearing loss sweating weakness vomiting,Ear Infection
+persistent sadness loss of interest fatigue chills loss of appetite dizziness,Depression
+yellow skin dark urine fatigue body ache sweating fatigue,Jaundice
+runny nose sneezing itchy eyes severe fatigue persistent,Allergic Rhinitis
+ear pain discharge hearing loss chills vomiting nausea,Ear Infection
+weight loss anxiety sweating palpitations body ache persistent loss of appetite,Hyperthyroidism
+shortness of breath wheezing chest tightness chills severe mild,Asthma
+high fever severe headache eye pain joint pain rash persistent vomiting dizziness,Dengue
+vomiting abdominal cramps food poisoning loss of appetite nausea sweating,Food Poisoning
+tremor stiffness slow movement sweating mild fatigue,Parkinson's Disease
+abdominal pain diarrhea vomiting dehydration loss of appetite dizziness vomiting,Gastroenteritis
+memory loss confusion disorientation severe body ache weakness,Alzheimer's Disease
+high fever severe headache eye pain joint pain rash dizziness weakness sweating,Dengue
+persistent cough weight loss night sweats nausea fatigue body ache,Tuberculosis
+persistent sadness loss of interest fatigue sweating body ache dizziness,Depression
+tremor stiffness slow movement sweating loss of appetite nausea,Parkinson's Disease
+runny nose sneezing itchy eyes mild weakness loss of appetite,Allergic Rhinitis
+dry cough fever breathing difficulty nausea severe headache,COVID-19
+ear pain discharge hearing loss loss of appetite mild vomiting,Ear Infection
+leg swelling pain redness weakness headache nausea,Deep Vein Thrombosis
+fear anxiety sweating trembling sweating weakness vomiting,Anxiety Disorder
+bone pain fractures weakness weakness body ache headache,Osteoporosis
+burning urination pelvic pain fever headache chills mild,Urinary Tract Infection
+fever cough cold sore throat vomiting body ache fatigue,Common Cold
+fear anxiety sweating trembling fatigue weakness persistent,Anxiety Disorder
+sore throat difficulty swallowing fever chills dizziness headache,Tonsillitis
+abdominal pain diarrhea vomiting dehydration headache vomiting loss of appetite,Gastroenteritis
+sore throat difficulty swallowing fever chills persistent dizziness,Tonsillitis
+yellow skin dark urine fatigue persistent fatigue mild,Jaundice
+joint pain stiffness swelling mild vomiting weakness,Arthritis
+joint pain stiffness swelling mild body ache sweating,Arthritis
+vomiting abdominal cramps food poisoning vomiting fatigue mild,Food Poisoning
+frequent urination excessive thirst weight loss severe vomiting dizziness,Diabetes
+persistent cough weight loss night sweats fatigue weakness headache,Tuberculosis
+fear anxiety sweating trembling mild body ache vomiting,Anxiety Disorder
+frequent urination excessive thirst weight loss dizziness weakness loss of appetite,Diabetes
+shortness of breath wheezing chest tightness fatigue headache body ache,Asthma
+bone pain fractures weakness body ache chills mild,Osteoporosis
+chest pain shortness of breath sweating sweating fatigue dizziness,Heart Attack
+abdominal pain diarrhea vomiting dehydration headache sweating dizziness,Gastroenteritis
+frequent urination excessive thirst weight loss severe loss of appetite dizziness,Diabetes
+burning urination pelvic pain fever loss of appetite dizziness persistent,Urinary Tract Infection
+headache nausea sensitivity to light chills dizziness body ache,Migraine
+weight loss anxiety sweating palpitations vomiting chills fatigue,Hyperthyroidism
+high fever headache body pain fatigue severe nausea fatigue,Viral Fever
+ear pain discharge hearing loss vomiting dizziness weakness,Ear Infection
+tremor stiffness slow movement vomiting persistent dizziness,Parkinson's Disease
+tremor stiffness slow movement persistent weakness loss of appetite,Parkinson's Disease
+persistent sadness loss of interest fatigue severe fatigue chills,Depression
+persistent sadness loss of interest fatigue weakness loss of appetite dizziness,Depression
+fever cough cold sore throat dizziness mild fatigue,Common Cold
+yellow skin dark urine fatigue dizziness chills fatigue,Jaundice
+continuous fever abdominal pain weakness persistent loss of appetite nausea,Typhoid
+dry cough fever breathing difficulty weakness severe body ache,COVID-19
+high fever headache body pain fatigue sweating chills persistent,Viral Fever
+sore throat difficulty swallowing fever weakness chills vomiting,Tonsillitis
+fever cough cold sore throat persistent chills nausea,Common Cold
+vomiting abdominal cramps food poisoning weakness dizziness vomiting,Food Poisoning
+sore throat difficulty swallowing fever loss of appetite weakness headache,Tonsillitis
+weight gain fatigue cold intolerance body ache headache vomiting,Hypothyroidism
+fever cough cold sore throat weakness sweating loss of appetite,Common Cold
+headache nausea sensitivity to light chills body ache weakness,Migraine
+fear anxiety sweating trembling loss of appetite dizziness vomiting,Anxiety Disorder
+yellow skin dark urine fatigue body ache sweating chills,Jaundice
+fear anxiety sweating trembling loss of appetite fatigue sweating,Anxiety Disorder
+runny nose sneezing itchy eyes sweating nausea persistent,Allergic Rhinitis
+leg swelling pain redness body ache weakness loss of appetite,Deep Vein Thrombosis
+high fever severe headache eye pain joint pain rash body ache nausea weakness,Dengue
+headache nausea sensitivity to light weakness persistent vomiting,Migraine
+high fever headache body pain fatigue persistent fatigue mild,Viral Fever
+frequent urination excessive thirst weight loss loss of appetite dizziness body ache,Diabetes
+persistent cough weight loss night sweats nausea severe fatigue,Tuberculosis
+weight loss anxiety sweating palpitations dizziness fatigue severe,Hyperthyroidism
+itching skin rash white patches vomiting persistent sweating,Fungal Infection
+weight gain fatigue cold intolerance severe body ache fatigue,Hypothyroidism
+vomiting abdominal cramps food poisoning loss of appetite mild body ache,Food Poisoning
+abdominal pain diarrhea vomiting dehydration nausea weakness fatigue,Gastroenteritis
+high fever severe headache eye pain joint pain rash nausea sweating weakness,Dengue
+persistent cough weight loss night sweats loss of appetite chills mild,Tuberculosis
+abdominal pain diarrhea vomiting dehydration weakness dizziness severe,Gastroenteritis
+vomiting abdominal cramps food poisoning fatigue mild severe,Food Poisoning
+high fever headache body pain fatigue fatigue dizziness loss of appetite,Viral Fever
+skin rash itching redness swelling dizziness body ache weakness,Allergy
+dry cough fever breathing difficulty sweating fatigue mild,COVID-19
+dry cough fever breathing difficulty severe dizziness body ache,COVID-19
+sore throat difficulty swallowing fever vomiting dizziness headache,Tonsillitis
+weight gain fatigue cold intolerance fatigue mild nausea,Hypothyroidism
+ear pain discharge hearing loss weakness mild body ache,Ear Infection
+itching skin rash white patches body ache fatigue chills,Fungal Infection
+frequent urination excessive thirst weight loss weakness body ache sweating,Diabetes
+persistent cough weight loss night sweats mild nausea headache,Tuberculosis
+vomiting abdominal cramps food poisoning dizziness nausea severe,Food Poisoning
+fear anxiety sweating trembling body ache sweating nausea,Anxiety Disorder
+chest pain shortness of breath sweating loss of appetite headache weakness,Heart Attack
+bone pain fractures weakness nausea dizziness mild,Osteoporosis
+bone pain fractures weakness loss of appetite dizziness weakness,Osteoporosis
+continuous fever abdominal pain weakness vomiting persistent mild,Typhoid
+persistent sadness loss of interest fatigue sweating persistent severe,Depression
+headache nausea sensitivity to light weakness vomiting body ache,Migraine
+fever with chills sweating nausea loss of appetite vomiting chills,Malaria
+skin rash itching redness swelling fatigue chills persistent,Allergy
+memory loss confusion disorientation headache body ache persistent,Alzheimer's Disease
+persistent sadness loss of interest fatigue weakness loss of appetite sweating,Depression
+burning urination pelvic pain fever dizziness loss of appetite mild,Urinary Tract Infection
+leg swelling pain redness persistent sweating fatigue,Deep Vein Thrombosis
+runny nose sneezing itchy eyes headache weakness chills,Allergic Rhinitis
+runny nose sneezing itchy eyes dizziness fatigue loss of appetite,Allergic Rhinitis
+tremor stiffness slow movement headache chills mild,Parkinson's Disease
+runny nose sneezing itchy eyes chills mild loss of appetite,Allergic Rhinitis
+fever with chills sweating nausea chills dizziness headache,Malaria
+vomiting abdominal cramps food poisoning vomiting loss of appetite persistent,Food Poisoning
+vomiting abdominal cramps food poisoning dizziness weakness body ache,Food Poisoning
+vomiting abdominal cramps food poisoning loss of appetite vomiting nausea,Food Poisoning
+chest pain shortness of breath sweating nausea loss of appetite severe,Heart Attack
+vision loss headache nausea headache dizziness persistent,Glaucoma
+yellow skin dark urine fatigue persistent severe loss of appetite,Jaundice
+abdominal pain diarrhea vomiting dehydration sweating dizziness chills,Gastroenteritis
+yellow skin dark urine fatigue fatigue dizziness nausea,Jaundice
+skin rash itching redness swelling sweating body ache mild,Allergy
+high fever severe headache eye pain joint pain rash nausea sweating headache,Dengue
+persistent sadness loss of interest fatigue mild persistent severe,Depression
+fever cough cold sore throat vomiting mild headache,Common Cold
+chest pain shortness of breath sweating persistent vomiting chills,Heart Attack
+headache nausea sensitivity to light severe body ache chills,Migraine
+skin rash itching redness swelling sweating chills persistent,Allergy
+headache nausea sensitivity to light weakness loss of appetite body ache,Migraine
+abdominal pain diarrhea vomiting dehydration loss of appetite vomiting body ache,Gastroenteritis
+shortness of breath wheezing chest tightness fatigue persistent severe,Asthma
+frequent urination excessive thirst weight loss nausea persistent severe,Diabetes
+burning urination pelvic pain fever loss of appetite fatigue body ache,Urinary Tract Infection
+chest pain shortness of breath sweating vomiting headache chills,Heart Attack
+vision loss headache nausea dizziness chills sweating,Glaucoma
+itching skin rash white patches headache loss of appetite nausea,Fungal Infection
+leg swelling pain redness body ache mild persistent,Deep Vein Thrombosis
+weight gain fatigue cold intolerance nausea mild weakness,Hypothyroidism
+frequent urination excessive thirst weight loss sweating severe headache,Diabetes
+high fever severe headache eye pain joint pain rash headache severe loss of appetite,Dengue
+bone pain fractures weakness severe persistent chills,Osteoporosis
+weight gain fatigue cold intolerance dizziness persistent headache,Hypothyroidism
+vision loss headache nausea weakness loss of appetite nausea,Glaucoma
+joint pain stiffness swelling body ache nausea dizziness,Arthritis
+leg swelling pain redness weakness severe headache,Deep Vein Thrombosis
+joint pain stiffness swelling weakness body ache vomiting,Arthritis
+skin rash itching redness swelling sweating severe vomiting,Allergy
+joint pain stiffness swelling severe body ache nausea,Arthritis
+dry cough fever breathing difficulty sweating persistent weakness,COVID-19
+tremor stiffness slow movement persistent loss of appetite weakness,Parkinson's Disease
+dry cough fever breathing difficulty weakness vomiting sweating,COVID-19
+leg swelling pain redness sweating fatigue persistent,Deep Vein Thrombosis
+bone pain fractures weakness dizziness body ache persistent,Osteoporosis
+dry cough fever breathing difficulty loss of appetite vomiting chills,COVID-19
+fever with chills sweating nausea weakness sweating chills,Malaria
+fear anxiety sweating trembling headache sweating weakness,Anxiety Disorder
+itching skin rash white patches nausea mild sweating,Fungal Infection
+shortness of breath wheezing chest tightness nausea vomiting body ache,Asthma
+abdominal pain diarrhea vomiting dehydration persistent mild headache,Gastroenteritis
+high fever headache body pain fatigue weakness vomiting fatigue,Viral Fever
+shortness of breath wheezing chest tightness chills headache body ache,Asthma
+fever with chills sweating nausea mild fatigue loss of appetite,Malaria
+vision loss headache nausea severe weakness chills,Glaucoma
+dry cough fever breathing difficulty sweating weakness persistent,COVID-19
+fever cough cold sore throat fatigue nausea headache,Common Cold
+vision loss headache nausea loss of appetite fatigue body ache,Glaucoma
+weight gain fatigue cold intolerance persistent weakness fatigue,Hypothyroidism
+skin rash itching redness swelling sweating chills persistent,Allergy
+burning urination pelvic pain fever sweating persistent mild,Urinary Tract Infection
+fever with chills sweating nausea loss of appetite persistent chills,Malaria
+fever with chills sweating nausea severe chills weakness,Malaria
+fear anxiety sweating trembling fatigue dizziness severe,Anxiety Disorder
+high fever headache body pain fatigue sweating nausea vomiting,Viral Fever
+frequent urination excessive thirst weight loss fatigue headache sweating,Diabetes
+tremor stiffness slow movement severe nausea mild,Parkinson's Disease
+persistent cough weight loss night sweats persistent vomiting body ache,Tuberculosis
+tremor stiffness slow movement body ache chills nausea,Parkinson's Disease
+frequent urination excessive thirst weight loss mild chills loss of appetite,Diabetes
+weight loss anxiety sweating palpitations dizziness mild weakness,Hyperthyroidism
+vomiting abdominal cramps food poisoning dizziness weakness severe,Food Poisoning
+weight loss anxiety sweating palpitations severe mild vomiting,Hyperthyroidism
+chest pain shortness of breath sweating fatigue body ache mild,Heart Attack
+joint pain stiffness swelling severe loss of appetite weakness,Arthritis
+frequent urination excessive thirst weight loss vomiting sweating mild,Diabetes
+high fever severe headache eye pain joint pain rash chills persistent fatigue,Dengue
+ear pain discharge hearing loss persistent fatigue weakness,Ear Infection
+memory loss confusion disorientation weakness vomiting mild,Alzheimer's Disease
+fear anxiety sweating trembling headache weakness body ache,Anxiety Disorder
+weight loss anxiety sweating palpitations mild sweating severe,Hyperthyroidism
+headache nausea sensitivity to light vomiting persistent headache,Migraine
+vision loss headache nausea body ache fatigue vomiting,Glaucoma
+joint pain stiffness swelling persistent vomiting loss of appetite,Arthritis
+joint pain stiffness swelling body ache headache weakness,Arthritis
+shortness of breath wheezing chest tightness chills loss of appetite vomiting,Asthma
+dry cough fever breathing difficulty vomiting mild body ache,COVID-19
+skin rash itching redness swelling sweating vomiting severe,Allergy
+abdominal pain diarrhea vomiting dehydration weakness persistent sweating,Gastroenteritis
+high fever headache body pain fatigue body ache chills persistent,Viral Fever
+weight gain fatigue cold intolerance mild fatigue severe,Hypothyroidism
+persistent cough weight loss night sweats body ache mild chills,Tuberculosis
+runny nose sneezing itchy eyes chills severe dizziness,Allergic Rhinitis
+joint pain stiffness swelling loss of appetite weakness sweating,Arthritis
+persistent sadness loss of interest fatigue loss of appetite weakness vomiting,Depression
+fever cough cold sore throat sweating mild weakness,Common Cold
+persistent sadness loss of interest fatigue dizziness persistent vomiting,Depression
