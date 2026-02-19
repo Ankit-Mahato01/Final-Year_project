@@ -25,7 +25,7 @@ X_train, X_test, y_train, y_test = train_test_split(
     stratify=y
 )
 
-# Vectorizer (restricted to avoid 100% accuracy)
+# Vectorizer 
 vectorizer = TfidfVectorizer(
     stop_words="english",
     max_features=300,

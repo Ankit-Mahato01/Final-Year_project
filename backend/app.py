@@ -29,7 +29,7 @@ def predict():
     # Vectorize
     X = vectorizer.transform([symptoms])
 
-    # Reject random / unknown input
+    # Unknown input rejection
     if X.sum() == 0:
         return jsonify({
             "error": "Symptoms not recognized. Please enter valid medical symptoms."
@@ -42,7 +42,7 @@ def predict():
 
     disease = predicted.lower().strip()
 
-    # Lookup medicine & remedies
+    # medicine & remedies
     meds = medicine_df[medicine_df["Disease"] == disease]
     remedies = remedy_df[remedy_df["Disease"] == disease]
 
