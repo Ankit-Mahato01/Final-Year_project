@@ -35,7 +35,7 @@ def predict():
             "error": "Symptoms not recognized. Please enter valid medical symptoms."
         }), 400
 
-    # Predict with confidence
+    
     proba = model.predict_proba(X)
     confidence = max(proba[0]) * 100
     predicted = model.classes_[proba[0].argmax()]
